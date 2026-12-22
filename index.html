@@ -1,192 +1,2242 @@
-<!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ferley Surten — Personal Hub</title>
-<meta name="description" content="Ferley Surten — Fridge Cigs UK, AI automation, and Web3 domains. Rare Monster Energy cases, learning in public, and a personal hub on ferleysurten.nft.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/fly.css">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Ferley Surten — personal hub. Fridge Cigs UK rare Monster cases, a live 27-agent Restaurant Agent System, Reviews and Demand Forecasting, Web3 domains and the Evolution of this page. Home of ferleysurten.nft." />
+<link rel="icon" href="data:," />
+<title>Ferley Surten — ferleysurten.nft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" /></noscript>
 <style>
-:root{--bg:#05060f;--bg2:#0a0d20;--card:#0d1026;--cyan:#22d3ee;--mag:#f472b6;--vio:#8b5cf6;--text:#e8ecff;--mut:#9aa3c7;--line:rgba(34,211,238,.25)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(34,211,238,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0,black 30%,transparent 75%)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.012) 3px 4px)}
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-h1,h2,h3,.display{font-family:Orbitron,"Segoe UI",sans-serif;letter-spacing:.04em;line-height:1.15}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
-#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--mag),var(--vio));z-index:99}
-header{position:sticky;top:0;z-index:90;background:rgba(5,6,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 20px;max-width:1080px;margin:0 auto}
-.brand{font-family:Orbitron,sans-serif;font-weight:900;color:#fff;letter-spacing:.08em}
-.brand b{color:var(--cyan)}
-.nav nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-.nav nav a{color:var(--mut);padding:8px 12px;border-radius:999px;font-size:.92rem}
-.nav nav a:hover{color:#fff;text-decoration:none;background:rgba(34,211,238,.12)}
-.nav nav a[aria-current="page"]{color:#04121a;background:var(--cyan);font-weight:700}
-.hero{padding:64px 0 28px;text-align:center}
-.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.28em;font-size:.75rem;font-weight:700}
-.hero h1{font-size:clamp(2rem,6vw,3.6rem);margin:14px 0}
-.hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--mag),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{color:var(--mut);max-width:680px;margin:0 auto 22px;font-size:1.08rem}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--cyan);color:#04121a;background:var(--cyan);font-weight:800;margin:6px}
-.btn.ghost{background:transparent;color:var(--cyan)}
-.btn:hover{text-decoration:none;filter:brightness(1.15)}
-.stage{position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#131a3d,#05060f 70%);margin:18px 0 28px}
-.stage canvas{display:block;width:100%;height:340px}
-.stage .cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:.85rem}
-.ticker{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;color:var(--cyan);font-family:Orbitron,sans-serif;font-size:.85rem;letter-spacing:.12em}
-.ticker span{display:inline-block;padding-left:100%;animation:tick 26s linear infinite}
-@keyframes tick{to{transform:translateX(-100%)}}
-section{padding:34px 0}
-.bio{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:16px;padding:22px 24px;margin:28px 0}
-.bio h2{font-size:1.3rem;margin-bottom:8px}
-.bio p{color:var(--mut);max-width:720px}
-h2{font-size:1.7rem;margin-bottom:12px}
-h2 .dot{color:var(--mag)}
-.sub{color:var(--mut);max-width:720px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:var(--cyan)}
-.card h3{margin-bottom:8px}
-.card p{color:var(--mut)}
-.mini{height:120px;border-radius:12px;margin-bottom:14px;overflow:hidden;border:1px solid var(--line)}
-.mini canvas{width:100%;height:120px;display:block}
-.price{font-family:Orbitron,sans-serif;font-size:2rem;color:var(--cyan)}
-.facts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0}
-.facts div{border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--mut);font-size:.9rem}
-.facts b{color:#fff}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.chip{border:1px solid var(--line);background:#0a0d20;color:var(--text);border-radius:999px;padding:9px 15px;cursor:pointer;font:inherit}
-.chip[aria-pressed="true"]{background:var(--cyan);color:#04121a;border-color:var(--cyan);font-weight:800}
-.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:520px}
-.calc .row{display:flex;align-items:center;gap:14px;margin:12px 0}
-.calc button{width:44px;height:44px;border-radius:50%;border:1px solid var(--cyan);background:transparent;color:var(--cyan);font-size:1.4rem;cursor:pointer}
-.calc .total{font-family:Orbitron,sans-serif;font-size:1.6rem;color:var(--cyan)}
-.note{color:var(--mut);font-size:.92rem}
-.steps{counter-reset:s;display:grid;gap:12px}
-.step{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--vio);border-radius:12px;padding:18px}
-.step h3{margin-bottom:6px}
-.step p{color:var(--mut)}
-.domain{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}
-.domain code{font-family:Orbitron,sans-serif;font-size:1.15rem;color:var(--cyan)}
-.copy{border:1px solid var(--cyan);background:transparent;color:var(--cyan);border-radius:999px;padding:8px 16px;cursor:pointer;font:inherit}
-.copy:hover{background:var(--cyan);color:#04121a}
-.timeline{border-left:2px solid var(--vio);margin:10px 0 10px 8px;padding-left:24px;display:grid;gap:22px}
-.tl{position:relative}
-.tl::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-.tl h3{margin-bottom:6px}
-.tl p{color:var(--mut)}
-.tl .tag{display:inline-block;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mag);margin-bottom:6px}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){.hero{padding:44px 0 20px}.stage canvas{height:260px}.nav nav{margin-left:0}.facts{justify-content:flex-start}}
+  :root{
+    --bg:#050405;
+    --bg-2:#080507;
+    --panel:#0d0a10;
+    --panel-2:#130c12;
+    --ink:#eaf7ff;
+    --ink-2:#a9bce0;
+    --ink-3:#6d7ea6;
+    --cyan:#00e5ff;
+    --cyan-dim:rgba(0,229,255,.16);
+    --magenta:#ff2bd6;
+    --violet:#8b5cff;
+    --acid:#c6ff3d;
+    --amber:#ffb02e;
+    --line:rgba(0,229,255,.18);
+    --line-2:rgba(139,92,255,.28);
+    --shadow:0 18px 50px rgba(0,0,0,.55);
+    --glow-c:0 0 22px rgba(0,229,255,.35);
+    --glow-m:0 0 22px rgba(255,45,32,.35);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:clip}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 550px at 85% -5%, rgba(125,21,12,.30), transparent 60%),
+      radial-gradient(900px 500px at -10% 22%, rgba(255,45,32,.08), transparent 60%),
+      radial-gradient(1000px 700px at 110% 78%, rgba(90,14,8,.24), transparent 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 55%, var(--bg) 100%);
+    color:var(--ink);
+    font-family:"Public Sans", system-ui, -apple-system, Segoe UI, sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block}
+  a{color:var(--cyan)}
+  button, a.btn, .flavour-btn, .qty-btn{ min-height:44px; }
+  ::selection{ background:#ff2d20; color:#fff; }
+  .wrap{max-width:1120px; margin:0 auto; padding:0 20px; position:relative; z-index:2}
 
-</style></head>
-<body><div id="progress"></div>
-<header><div class="nav"><a class="brand" href="./">SHIFT WORK <b>LABS</b></a><nav>
-<a href="./" aria-current="page">Home</a><a href="fridge-cigs/">Fridge Cigs</a><a href="ai-automation/">AI Automation</a><a href="domains/">Domains</a><a href="evolution/">Evolution</a>
-</nav></div></header>
-<main class="wrap">
-<div class="hero"><p class="eyebrow">Personal Hub • ferleysurten.nft</p>
-<h1>FERLEY <span>SURTEN</span></h1>
-<p class="lede">Three projects, one hub. Rare Monster Energy cases from Fridge Cigs UK, AI automation learned by building, and a Web3 identity on ferleysurten.nft.</p>
-<a class="btn" href="fridge-cigs/">Shop Fridge Cigs</a> <a class="btn ghost" href="evolution/">See the evolution</a></div>
-<div class="fly-scroll " id="home-fly-scroll">
-<div class="fly-sticky">
-<canvas id="home-fly-canvas" aria-label="Scroll fly-through 3D scene"></canvas>
-<div class="fly-fallback" id="home-fly-fallback"><strong>3D fly-through unavailable</strong><p>Your browser could not start WebGL, so the 3D scene is shown as a still page instead. All the text, prices and links below still work.</p></div>
-<p class="fly-hint">Scroll to fly ↓</p>
-<div class="fly-cap" id="home-cap-0"><h3>Three projects, one hub</h3><p>Scroll — the camera flies through all three projects, one by one.</p><a href="fridge-cigs/">Start with Fridge Cigs →</a></div>
-<div class="fly-cap" id="home-cap-1"><h3>Fridge Cigs UK</h3><p>Rare Monster Energy cases — £14.00 a sealed 12-can case (was £15.99 — promo ends 30 Dec).</p><a href="fridge-cigs/">Open the Fridge Cigs page →</a></div>
-<div class="fly-cap" id="home-cap-2"><h3>AI Automation</h3><p>Learning a high-value skill by building — learn, service, productise, teach.</p><a href="ai-automation/">Open the AI page →</a></div>
-<div class="fly-cap" id="home-cap-3"><h3>Web3 Domains</h3><p>ferleysurten.nft and ferleysurten.dao — a personal Web3 identity.</p><a href="domains/">Open the Domains page →</a></div>
-<div class="fly-dots"><span class="fly-dot"></span><span class="fly-dot"></span><span class="fly-dot"></span><span class="fly-dot"></span></div>
-<div class="fly-bar" id="home-fly-bar"></div>
+  /* ---------- Ambient background FX ---------- */
+  .bg-fx{ position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden; }
+  .bg-grid{
+    position:absolute; inset:-60px;
+    background:
+      linear-gradient(rgba(255,90,70,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,90,70,.05) 1px, transparent 1px);
+    background-size:52px 52px;
+    animation:grid-pan 14s linear infinite;
+    mask-image:radial-gradient(ellipse 90% 70% at 50% 30%, #000 30%, transparent 78%);
+    -webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 30%, #000 30%, transparent 78%);
+  }
+  @keyframes grid-pan{ from{ transform:translateY(0);} to{ transform:translateY(52px);} }
+  .orb{ position:absolute; border-radius:50%; filter:blur(70px); opacity:.5; will-change:transform; }
+  .orb-a{ width:420px; height:420px; background:rgba(255,64,40,.16); top:-120px; right:-80px; animation:orb-drift 16s ease-in-out infinite alternate; }
+  .orb-b{ width:380px; height:380px; background:rgba(125,21,12,.22); top:38%; left:-140px; animation:orb-drift 20s ease-in-out infinite alternate-reverse; }
+  .orb-c{ width:460px; height:460px; background:rgba(255,122,60,.10); bottom:-160px; right:12%; animation:orb-drift 24s ease-in-out infinite alternate; }
+  @keyframes orb-drift{ from{ transform:translate(0,0) scale(1);} to{ transform:translate(-50px,60px) scale(1.14);} }
+  .scanlines{
+    position:absolute; inset:0; opacity:.35;
+    background:repeating-linear-gradient(0deg, rgba(255,255,255,.022) 0 1px, transparent 1px 4px);
+  }
+  .scroll-progress{
+    position:fixed; top:0; left:0; height:3px; width:0%;
+    background:linear-gradient(90deg, #ff2d20, #ff7a3c, #ffb36b);
+    box-shadow:0 0 12px rgba(255,64,40,.7);
+    z-index:60;
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  .rv{ opacity:0; transform:translateY(26px) scale(.985); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .rv.in{ opacity:1; transform:none; }
+  .rv-d1{ transition-delay:.08s } .rv-d2{ transition-delay:.16s } .rv-d3{ transition-delay:.24s }
+
+  /* ---------- Identity header ---------- */
+  .identity{ padding:34px 0 0; }
+  .domain-bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;
+    margin-bottom:30px;
+  }
+  .domain-pill{
+    display:inline-flex; align-items:center; gap:10px;
+    background:rgba(10,10,30,.85); color:var(--ink);
+    border:1px solid var(--line); border-radius:999px; padding:6px 6px 6px 16px;
+    font-family:"JetBrains Mono", monospace; font-size:14px; font-weight:600;
+    box-shadow:var(--glow-c);
+  }
+  .domain-pill .dot{ width:8px; height:8px; border-radius:50%; background:var(--acid); flex:none; box-shadow:0 0 10px var(--acid); animation:blink 2.2s ease-in-out infinite; }
+  @keyframes blink{ 0%,100%{ opacity:1;} 50%{ opacity:.35;} }
+  .copy-btn{
+    border:1px solid var(--cyan); cursor:pointer; border-radius:999px;
+    background:rgba(0,229,255,.10); color:var(--cyan);
+    font-family:"Public Sans",sans-serif; font-weight:700; font-size:13px;
+    padding:8px 14px; min-height:36px;
+    display:inline-flex; align-items:center; gap:6px;
+    transition:background .2s, color .2s, transform .15s;
+  }
+  .copy-btn:hover{ background:var(--cyan); color:#02131a; }
+  .copy-btn:active{ transform:scale(.96); }
+  .copy-btn.copied{ background:var(--acid); border-color:var(--acid); color:#131a02; }
+  .also-owns{ font-size:13.5px; color:var(--ink-3); font-family:"JetBrains Mono",monospace; margin:0; }
+  .also-owns strong{ color:var(--cyan); font-weight:600; }
+
+  .hero-tag{
+    font-family:"JetBrains Mono",monospace; font-size:12.5px; font-weight:600;
+    letter-spacing:.22em; text-transform:uppercase; color:#ff5040;
+    margin:0 0 12px; text-shadow:0 0 14px rgba(255,45,32,.55);
+  }
+  h1{
+    font-family:"Orbitron", sans-serif;
+    font-weight:900; letter-spacing:.01em;
+    font-size:clamp(46px, 10.5vw, 104px);
+    line-height:.98; margin:0; text-transform:uppercase;
+    color:#f4fcff;
+    text-shadow:0 0 34px rgba(0,229,255,.35);
+  }
+  h1 .surten{
+    color:var(--cyan);
+    text-shadow:0 0 10px rgba(0,229,255,.9), 0 0 42px rgba(0,229,255,.55), 3px 0 0 rgba(255,43,214,.45), -3px 0 0 rgba(139,92,255,.45);
+    animation:neon-flicker 5.5s linear infinite;
+  }
+  @keyframes neon-flicker{
+    0%, 6.5%, 8%, 100%{ opacity:1; }
+    7%{ opacity:.55; }
+    42%, 44.5%{ opacity:1; }
+    43.5%{ opacity:.7; }
+  }
+  .intro{ display:grid; grid-template-columns:1fr; gap:18px; margin:24px 0 30px; max-width:780px; }
+  .intro p{ margin:0; font-size:clamp(17px,2.4vw,20px); line-height:1.55; color:var(--ink-2); }
+  .intro p strong{ color:var(--ink); }
+  .quick-links{ display:flex; flex-wrap:wrap; gap:10px; }
+  .btn{
+    position:relative; overflow:hidden;
+    display:inline-flex; align-items:center; gap:8px;
+    text-decoration:none; font-weight:700; font-size:15px;
+    border-radius:10px; padding:12px 20px;
+    border:1.5px solid var(--cyan); transition:transform .15s, box-shadow .2s, background .2s;
+  }
+  .btn::after{
+    content:""; position:absolute; top:0; left:-80%; width:50%; height:100%;
+    background:linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent);
+    transform:skewX(-20deg); transition:left .5s ease;
+  }
+  .btn:hover::after{ left:130%; }
+  .btn:active{ transform:scale(.97); }
+  .btn-primary{ background:linear-gradient(120deg, #ff3b26, #a3120a); border-color:transparent; color:#fff; box-shadow:var(--glow-m); }
+  .btn-primary:hover{ box-shadow:0 0 34px rgba(255,45,32,.5); }
+  .btn-cyan{ background:var(--cyan); border-color:var(--cyan); color:#02131a; box-shadow:var(--glow-c); }
+  .btn-ghost{ background:rgba(0,229,255,.05); color:var(--cyan); }
+  .btn-ghost:hover{ background:rgba(0,229,255,.14); }
+
+  /* ---------- Ticker ---------- */
+  .ticker{
+    margin:34px 0 6px; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background:rgba(8,8,24,.72); overflow:hidden; white-space:nowrap;
+    mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    -webkit-mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  }
+  .ticker-track{ display:inline-flex; padding:11px 0; animation:marquee 30s linear infinite; will-change:transform; }
+  .ticker:hover .ticker-track{ animation-play-state:paused; }
+  .ticker-track span{
+    font-family:"JetBrains Mono",monospace; font-size:13px; font-weight:600;
+    letter-spacing:.18em; text-transform:uppercase; color:var(--ink-2); padding:0 18px;
+  }
+  .ticker-track span b{ color:var(--cyan); font-weight:700; }
+  .ticker-track span i{ color:var(--magenta); font-style:normal; }
+  @keyframes marquee{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* ---------- Samurai gateway hero ---------- */
+  .hero-stage{
+    position:relative; margin-top:12px;
+    height:min(92svh, 880px); min-height:600px;
+    border-radius:22px; overflow:hidden; isolation:isolate;
+    background:#050505; color:var(--ink);
+    border:1px solid rgba(255,84,60,.28);
+    box-shadow:0 0 0 1px rgba(255,45,32,.07), 0 0 64px rgba(125,21,12,.35), var(--shadow);
+    touch-action:pan-y;
+  }
+  .hero-gl{ position:absolute; inset:0; z-index:0; }
+  .hero-gl canvas{ display:block; width:100%; height:100%; }
+  .hglass{
+    background:rgba(12,10,12,.55); border:1px solid rgba(255,255,255,.14); border-radius:16px;
+    backdrop-filter:blur(14px) saturate(1.25); -webkit-backdrop-filter:blur(14px) saturate(1.25);
+  }
+  .hero-loader{
+    position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); z-index:4;
+    display:flex; flex-direction:column; align-items:center; gap:13px;
+    padding:22px 30px; pointer-events:none;
+    transition:opacity .7s ease, visibility .7s;
+  }
+  .hero-loader.done{ opacity:0; visibility:hidden; }
+  .hero-loader .lring{
+    width:34px; height:34px; border-radius:50%;
+    border:2px solid rgba(255,255,255,.14); border-top-color:#ff4030;
+    animation:lspin .9s linear infinite;
+  }
+  @keyframes lspin{ to{ transform:rotate(360deg);} }
+  .hero-loader .llabel{ margin:0; font-family:"JetBrains Mono",monospace; font-size:11px; letter-spacing:.22em; color:var(--ink-2); }
+  .hero-loader .ltrack{ width:168px; height:3px; border-radius:2px; background:rgba(255,255,255,.12); overflow:hidden; }
+  .hero-loader .lfill{ display:block; height:100%; width:0%; background:#ff4030; border-radius:2px; transition:width .25s ease; }
+  .hero-loader .lpct{ margin:0; font-family:"JetBrains Mono",monospace; font-size:11px; letter-spacing:.14em; color:var(--ink-3); font-variant-numeric:tabular-nums; }
+  .hero-scanwash{ position:absolute; inset:0; z-index:3; pointer-events:none; overflow:hidden; }
+  .hero-scanband{
+    position:absolute; left:0; right:0; top:-22%; height:22%; opacity:0;
+    background:linear-gradient(to bottom, rgba(255,45,32,0) 0%, rgba(255,45,32,.10) 55%, rgba(255,80,60,.28) 88%, rgba(255,120,100,.55) 100%);
+  }
+  .hero-ui{
+    position:absolute; inset:0; z-index:5;
+    display:flex; align-items:center;
+    padding:clamp(16px, 3.5vw, 40px);
+    pointer-events:none;
+  }
+  .hero-copy{ pointer-events:auto; position:relative; max-width:560px; padding:clamp(20px, 3vw, 32px); border-radius:20px; }
+  .hero-copy .domain-bar{ margin-bottom:20px; justify-content:flex-start; gap:14px; }
+  .hero-copy h1{ font-size:clamp(42px, 6.2vw, 78px); }
+  .hero-copy .intro{ margin:18px 0 0; max-width:none; }
+  .hero-hint{
+    margin:18px 0 0; font-family:"JetBrains Mono",monospace; font-size:11px;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--ink-3);
+  }
+  .hero-hint b{ color:#ff6a50; font-weight:700; }
+
+  /* photo fallback (only if the 3D model cannot load) */
+  .hero-photo{ position:absolute; inset:0; z-index:0; }
+  .hero-photo[hidden]{ display:none; }
+  .ph-backdrop{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+  .ph-nebula{
+    position:absolute; left:69%; top:46%; width:130vmin; height:130vmin;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle, rgba(125,21,12,.42) 0%, rgba(90,14,8,.20) 42%, rgba(0,0,0,0) 68%);
+  }
+  .ph-ring{
+    position:absolute; left:69%; top:46%; width:74vmin; height:74vmin;
+    transform:translate(-50%,-50%); border-radius:50%;
+    border:2px solid rgba(255,84,60,.50);
+    box-shadow:0 0 34px 6px rgba(255,64,40,.22), inset 0 0 34px 6px rgba(255,64,40,.16);
+  }
+  .ph-wrap{
+    position:absolute; top:50%; right:2%; transform:translateY(-50%);
+    height:104%; aspect-ratio:3 / 4; max-width:64%;
+  }
+  .ph-fig{ position:absolute; inset:0; will-change:transform; }
+  .ph-fig img{
+    display:block; width:100%; height:100%; object-fit:cover; object-position:50% 50%;
+    -webkit-mask-image:radial-gradient(ellipse 74% 68% at 50% 45%, #000 52%, rgba(0,0,0,.85) 66%, transparent 84%);
+    mask-image:radial-gradient(ellipse 74% 68% at 50% 45%, #000 52%, rgba(0,0,0,.85) 66%, transparent 84%);
+    user-select:none; -webkit-user-drag:none;
+  }
+  .ph-eye{
+    position:absolute; top:20.6%; width:9%; aspect-ratio:1; border-radius:50%;
+    transform:translate(-50%,-50%); pointer-events:none; opacity:0;
+    background:radial-gradient(circle, rgba(255,70,50,.95) 0%, rgba(255,45,32,.45) 38%, rgba(255,45,32,0) 70%);
+    transition:opacity .25s ease;
+  }
+  .ph-eye.l{ left:47%; } .ph-eye.r{ left:53%; }
+  .ph-fig.scanning .ph-eye{ opacity:1; }
+  .ph-beam{
+    position:absolute; top:20.6%; width:4px; height:68%;
+    transform-origin:50% 0; pointer-events:none; opacity:0;
+    background:linear-gradient(to bottom, rgba(255,90,70,.95), rgba(255,45,32,.45) 55%, rgba(255,45,32,0));
+    filter:blur(.6px); border-radius:4px;
+    box-shadow:0 0 18px 4px rgba(255,45,32,.45);
+  }
+  .ph-beam.l{ left:47%; } .ph-beam.r{ left:53%; }
+  .ph-fig.scanning .ph-beam.l{ animation:sweepL 1.5s cubic-bezier(.3,.6,.4,1) forwards; }
+  .ph-fig.scanning .ph-beam.r{ animation:sweepR 1.5s cubic-bezier(.3,.6,.4,1) forwards; }
+  @keyframes sweepL{
+    0%{ opacity:0; transform:rotate(14deg);} 12%{ opacity:.95; }
+    50%{ transform:rotate(-16deg);} 82%{ opacity:.85; } 100%{ opacity:0; transform:rotate(10deg); }
+  }
+  @keyframes sweepR{
+    0%{ opacity:0; transform:rotate(-14deg);} 12%{ opacity:.95; }
+    50%{ transform:rotate(16deg);} 82%{ opacity:.85; } 100%{ opacity:0; transform:rotate(-10deg); }
+  }
+  .ph-hit{
+    position:absolute; left:50%; top:84%; width:46%; aspect-ratio:2.4; transform:translate(-50%,-50%);
+    border-radius:50%; pointer-events:none; opacity:0;
+    background:radial-gradient(ellipse, rgba(255,60,40,.5), rgba(255,45,32,0) 70%);
+  }
+  .ph-fig.scanning .ph-hit{ animation:hitPulse 1.5s ease forwards; }
+  @keyframes hitPulse{ 0%{ opacity:0; } 18%{ opacity:1; } 80%{ opacity:.7; } 100%{ opacity:0; } }
+
+  @media (max-width:700px){
+    .hero-stage{ height:106svh; min-height:600px; }
+    .ph-backdrop .ph-nebula, .ph-backdrop .ph-ring{ left:50%; }
+    .ph-wrap{ right:auto; left:50%; top:0; transform:translateX(-50%); height:88%; max-width:118%; }
+    .hero-ui{ align-items:flex-end; padding:16px; }
+    /* headline rides on the scene: card chrome dissolves into a scrim,
+       copy sits in front of his lower half, helmet and torso stay clear */
+    .hero-copy{
+      background:transparent; border-color:transparent;
+      backdrop-filter:none; -webkit-backdrop-filter:none;
+      max-width:none; width:100%; overflow:visible;
+      padding:20px 4px 2px; pointer-events:none;
+    }
+    .hero-copy a, .hero-copy button{ pointer-events:auto; }
+    .hero-copy::before{
+      content:""; position:absolute; z-index:-1;
+      left:-24px; right:-24px; top:-110px; bottom:-30px;
+      background:linear-gradient(to top, rgba(4,4,6,.90) 46%, rgba(4,4,6,.62) 72%, rgba(4,4,6,0) 100%);
+      pointer-events:none;
+    }
+    .hero-copy h1{ font-size:clamp(38px, 11vw, 54px); }
+    .hero-copy .intro p{ font-size:16px; }
+    .hero-copy .domain-bar{ margin-bottom:14px; }
+    .hero-copy h1, .hero-copy .hero-tag, .hero-copy .intro p, .hero-copy .hero-hint{
+      text-shadow:0 1px 3px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.5);
+    }
+  }
+
+  /* ---------- Gate bar: the landing is the gateway ---------- */
+  .gate-bar{ display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .gate{
+    flex:1 1 150px; display:flex; align-items:center; gap:10px;
+    text-decoration:none; color:var(--ink-2);
+    background:rgba(10,8,10,.72); border:1px solid rgba(255,84,60,.22); border-radius:14px;
+    padding:12px 16px; font-weight:700; font-size:14.5px; min-height:52px;
+    backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+    transition:border-color .25s, color .25s, box-shadow .25s, transform .15s;
+  }
+  .gate:hover{ color:#fff; border-color:rgba(255,64,40,.75); box-shadow:0 0 22px rgba(255,45,32,.28); transform:translateY(-2px); }
+  .gate:active{ transform:scale(.98); }
+  .gate-num{ font-family:"JetBrains Mono",monospace; font-size:11.5px; font-weight:700; letter-spacing:.1em; color:#ff6a50; }
+  .gate-arr{ margin-left:auto; color:#ff6a50; font-weight:700; }
+
+  /* ---------- Portal page transition ---------- */
+  .portal-transition{
+    position:fixed; inset:0; z-index:90; display:grid; place-items:center;
+    pointer-events:none; opacity:0; visibility:hidden;
+    transition:opacity .45s ease, visibility 0s linear .45s;
+  }
+  .portal-transition .pt-veil{
+    position:absolute; inset:0;
+    background:radial-gradient(ellipse 90% 90% at 50% 50%, rgba(24,5,3,.88), rgba(3,2,2,.97) 75%);
+  }
+  .portal-transition .pt-ring{
+    position:relative; width:150px; height:150px; border-radius:50%;
+    border:2px solid rgba(255,84,60,.85);
+    box-shadow:0 0 44px 10px rgba(255,64,40,.35), inset 0 0 44px 8px rgba(255,64,40,.28);
+    transform:scale(.35); opacity:0;
+    transition:transform .5s cubic-bezier(.3,.7,.3,1), opacity .4s ease;
+  }
+  .portal-transition .pt-ring::after{
+    content:""; position:absolute; inset:16px; border-radius:50%;
+    border:1.5px dashed rgba(255,150,130,.55);
+  }
+  .portal-transition.in{ opacity:1; visibility:visible; transition:opacity .3s ease; }
+  .portal-transition.in .pt-ring{ transform:scale(2.4); opacity:1; }
+  .portal-transition.out{ opacity:0; }
+  .portal-transition.out .pt-ring{ transform:scale(3.4); opacity:0; }
+
+  /* ---------- Facts strip ---------- */
+  .facts{
+    display:grid; grid-template-columns:repeat(2,1fr); gap:0;
+    background:rgba(10,10,30,.82); border:1px solid var(--line); border-radius:var(--radius);
+    margin:30px 0 8px; overflow:hidden; box-shadow:var(--shadow);
+  }
+  .fact{ padding:18px 20px; border-bottom:1px solid var(--line); transition:background .25s; }
+  .fact:hover{ background:rgba(0,229,255,.06); }
+  .fact:nth-child(odd){ border-right:1px solid var(--line); }
+  .fact:nth-last-child(-n+2){ border-bottom:0; }
+  .fact dt{ font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--cyan); margin:0 0 4px; font-family:"JetBrains Mono",monospace; }
+  .fact dd{ margin:0; font-weight:700; font-size:16.5px; line-height:1.35; }
+  .fact dd small{ display:block; font-weight:500; font-size:13.5px; color:var(--ink-2); margin-top:2px; }
+  @media (min-width:760px){
+    .facts{ grid-template-columns:repeat(4,1fr); }
+    .fact{ border-bottom:0; border-right:1px solid var(--line); }
+    .fact:last-child{ border-right:0; }
+    .fact:nth-child(odd){ border-right:1px solid var(--line); }
+  }
+
+  /* ---------- Sections ---------- */
+  section{ padding:48px 0 8px; }
+  .sec-head{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:8px; }
+  .sec-num{
+    font-family:"JetBrains Mono",monospace; font-size:13px; font-weight:700;
+    color:var(--cyan); border:1.5px solid var(--cyan); border-radius:8px; padding:3px 9px;
+    box-shadow:inset 0 0 12px rgba(0,229,255,.18);
+  }
+  .sec-num.mag{ color:var(--magenta); border-color:var(--magenta); box-shadow:inset 0 0 12px rgba(255,43,214,.18); }
+  .sec-num.vio{ color:#b79aff; border-color:var(--violet); box-shadow:inset 0 0 12px rgba(139,92,255,.22); }
+  h2{
+    font-family:"Orbitron",sans-serif; font-weight:800; letter-spacing:.01em;
+    font-size:clamp(27px,5.2vw,42px); line-height:1.08; margin:0; text-transform:uppercase;
+  }
+  .sec-lede{ color:var(--ink-2); font-size:17px; max-width:660px; margin:10px 0 24px; }
+  .sec-lede strong{ color:var(--ink); }
+
+  .split{ display:grid; grid-template-columns:1fr; gap:22px; align-items:start; }
+  @media (min-width:820px){ .split{ grid-template-columns:1fr 1fr; gap:32px; } }
+  .split figure{
+    margin:0; border-radius:var(--radius); overflow:hidden; border:1px solid var(--line-2);
+    box-shadow:var(--shadow); position:relative;
+  }
+  .split figure::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(160deg, rgba(0,229,255,.14), transparent 45%, rgba(255,43,214,.12));
+    pointer-events:none;
+  }
+  .split figure img{ width:100%; height:100%; object-fit:cover; aspect-ratio:4/3; filter:saturate(1.25); transition:transform .8s ease; }
+  .split figure:hover img{ transform:scale(1.05); }
+  @media (min-width:820px){ .split figure img{ aspect-ratio:auto; min-height:340px; } }
+
+  /* ---------- Project cards with CSS-3D objects ---------- */
+  .proj-grid{ display:grid; grid-template-columns:1fr; gap:16px; margin-top:6px; }
+  @media (min-width:820px){ .proj-grid{ grid-template-columns:repeat(3,1fr); } }
+  .proj-card{
+    position:relative; display:block; text-decoration:none; color:var(--ink);
+    background:linear-gradient(165deg, rgba(16,16,44,.92), rgba(8,8,22,.94));
+    border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px 20px 20px; overflow:hidden;
+    transition:border-color .25s, box-shadow .25s;
+    transform-style:preserve-3d; will-change:transform;
+  }
+  .proj-card::before{
+    content:""; position:absolute; inset:0; opacity:0; transition:opacity .3s; pointer-events:none;
+    background:radial-gradient(420px 220px at var(--mx,50%) var(--my,0%), rgba(0,229,255,.16), transparent 65%);
+  }
+  .proj-card:hover::before{ opacity:1; }
+  .proj-card:hover{ border-color:var(--cyan); box-shadow:var(--glow-c), var(--shadow); }
+  .proj-card.mag:hover{ border-color:var(--magenta); box-shadow:var(--glow-m), var(--shadow); }
+  .proj-card.vio:hover{ border-color:var(--violet); box-shadow:0 0 22px rgba(139,92,255,.4), var(--shadow); }
+  .proj-visual{ height:148px; display:grid; place-items:center; perspective:650px; margin-bottom:8px; }
+  .floaty{ animation:floaty 5.2s ease-in-out infinite; transform-style:preserve-3d; }
+  .floaty.d1{ animation-delay:-1.6s; animation-duration:6s; }
+  .floaty.d2{ animation-delay:-3.1s; animation-duration:5.6s; }
+  @keyframes floaty{ 0%,100%{ transform:translateY(-5px);} 50%{ transform:translateY(7px);} }
+  /* mini can */
+  .mini-can{
+    width:62px; height:104px; border-radius:11px; position:relative;
+    background:linear-gradient(100deg, #4a2560 0%, #7b3f8c 28%, #a55cc0 50%, #7b3f8c 74%, #3c1e4e 100%);
+    box-shadow:0 14px 30px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.15);
+    animation:spin-y 7s linear infinite; transform-style:preserve-3d;
+  }
+  .mini-can::before{
+    content:""; position:absolute; top:-7px; left:50%; transform:translateX(-50%);
+    width:34px; height:9px; border-radius:5px; background:linear-gradient(180deg,#e8edf2,#9aa4ac);
+  }
+  .mini-can::after{
+    content:"VIKING BERRY"; position:absolute; inset:0; display:grid; place-items:center;
+    font-family:"Orbitron",sans-serif; font-weight:800; font-size:10.5px; letter-spacing:.08em;
+    color:#f3e8f7; text-align:center; padding:0 6px;
+  }
+  @keyframes spin-y{ from{ transform:rotateY(0deg);} to{ transform:rotateY(360deg);} }
+  /* neural core */
+  .mini-core{ position:relative; width:96px; height:96px; transform-style:preserve-3d; animation:core-spin 9s linear infinite; }
+  .mini-core .diamond{
+    position:absolute; inset:20px; transform:rotate(45deg);
+    border:2px solid var(--magenta); background:rgba(255,43,214,.12);
+    box-shadow:0 0 18px rgba(255,43,214,.45), inset 0 0 14px rgba(255,43,214,.3);
+  }
+  .mini-core .diamond.inner{ inset:34px; border-color:var(--cyan); background:rgba(0,229,255,.14); box-shadow:0 0 14px rgba(0,229,255,.5); animation:core-spin 5s linear infinite reverse; }
+  .mini-core .orbit-dot{
+    position:absolute; width:9px; height:9px; border-radius:50%; background:var(--cyan);
+    box-shadow:0 0 10px var(--cyan); top:2px; left:50%; margin-left:-4px;
+  }
+  @keyframes core-spin{ from{ transform:rotate(0deg);} to{ transform:rotate(360deg);} }
+  /* portal */
+  .mini-portal{
+    width:100px; height:100px; border-radius:50%; position:relative;
+    border:3px solid var(--violet);
+    box-shadow:0 0 24px rgba(139,92,255,.55), inset 0 0 24px rgba(139,92,255,.35);
+    animation:portal-tilt 7s ease-in-out infinite; transform-style:preserve-3d;
+  }
+  .mini-portal::before{
+    content:""; position:absolute; inset:14px; border-radius:50%;
+    border:2px dashed rgba(0,229,255,.65);
+    animation:core-spin 11s linear infinite;
+  }
+  .mini-portal::after{
+    content:""; position:absolute; top:50%; left:50%; width:16px; height:16px; margin:-8px 0 0 -8px;
+    border-radius:50%; background:var(--cyan); box-shadow:0 0 16px var(--cyan);
+    animation:blink 2.6s ease-in-out infinite;
+  }
+  @keyframes portal-tilt{ 0%,100%{ transform:rotateX(14deg) rotateY(-16deg);} 50%{ transform:rotateX(-10deg) rotateY(18deg);} }
+  .proj-card h3{ font-family:"Orbitron",sans-serif; font-size:19px; font-weight:700; margin:0 0 6px; text-transform:uppercase; letter-spacing:.02em; }
+  .proj-card p{ margin:0 0 14px; color:var(--ink-2); font-size:15px; }
+  .proj-link{ font-family:"JetBrains Mono",monospace; font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--cyan); }
+  .proj-card.mag .proj-link{ color:var(--magenta); }
+  .proj-card.vio .proj-link{ color:#b79aff; }
+  .proj-tag{
+    position:absolute; top:14px; right:14px;
+    font-family:"JetBrains Mono",monospace; font-size:10.5px; font-weight:700; letter-spacing:.14em;
+    color:var(--ink-3); border:1px solid var(--line); border-radius:999px; padding:3px 9px;
+  }
+
+  /* Fridge Cigs */
+  .price-row{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:4px 0 14px; }
+  .price{ font-family:"Orbitron",sans-serif; font-weight:800; font-size:40px; line-height:1; color:#fff; text-shadow:0 0 20px rgba(255,43,214,.45); }
+  .price-note{ color:var(--ink-2); font-size:14.5px; font-weight:600; }
+  .ticks{ list-style:none; margin:0 0 20px; padding:0; display:grid; gap:9px; }
+  .ticks li{ display:flex; gap:10px; align-items:flex-start; font-size:15.5px; color:var(--ink-2); }
+  .ticks li strong{ color:var(--ink); }
+  .ticks .tick{
+    flex:none; width:22px; height:22px; border-radius:6px; margin-top:2px;
+    background:rgba(0,229,255,.12); color:var(--cyan); border:1px solid rgba(0,229,255,.4);
+    display:grid; place-items:center; font-size:13px; font-weight:800;
+  }
+  .flavours{
+    background:rgba(10,10,30,.85); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px; margin-top:22px; box-shadow:var(--shadow);
+  }
+  .flavours h3{ margin:0 0 4px; font-family:"Orbitron",sans-serif; font-size:19px; font-weight:700; text-transform:uppercase; }
+  .flavours p.sub{ margin:0 0 14px; color:var(--ink-3); font-size:14px; }
+  .flavour-grid{ display:flex; flex-wrap:wrap; gap:8px; }
+  .flavour-btn{
+    cursor:pointer; border:1.5px solid var(--line); background:rgba(0,229,255,.04); color:var(--ink);
+    border-radius:999px; padding:10px 16px; font-family:"Public Sans",sans-serif; font-weight:600; font-size:14.5px;
+    display:inline-flex; align-items:center; gap:8px; transition:transform .15s, border-color .2s, background .2s;
+  }
+  .flavour-btn:hover{ transform:translateY(-2px); border-color:var(--cyan); }
+  .flavour-btn .swatch{ width:12px; height:12px; border-radius:50%; flex:none; box-shadow:0 0 8px currentColor; }
+  .flavour-btn[aria-pressed="true"]{ background:var(--cyan); color:#02131a; border-color:var(--cyan); box-shadow:var(--glow-c); }
+  .flavour-detail{
+    margin-top:16px; background:rgba(0,229,255,.06); border:1px solid rgba(0,229,255,.14); border-radius:12px;
+    padding:14px 16px; font-size:15px; color:var(--ink-2); min-height:56px;
+  }
+  .flavour-detail strong{ color:var(--ink); display:block; font-size:16px; margin-bottom:2px; }
+  .calc{
+    margin-top:16px; border:1.5px dashed rgba(0,229,255,.35); border-radius:var(--radius); padding:18px 20px;
+    display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between;
+    background:rgba(14,14,40,.7);
+  }
+  .calc label{ font-weight:700; font-size:15px; display:block; margin-bottom:8px; }
+  .qty{ display:inline-flex; align-items:center; gap:4px; background:rgba(4,4,13,.8); border:1px solid var(--line); border-radius:12px; padding:4px; }
+  .qty-btn{
+    width:44px; border:0; background:transparent; cursor:pointer; font-size:22px; font-weight:700; color:var(--cyan);
+    border-radius:9px; display:grid; place-items:center;
+  }
+  .qty-btn:hover{ background:rgba(0,229,255,.12); }
+  .qty-val{ min-width:44px; text-align:center; font-family:"JetBrains Mono",monospace; font-weight:600; font-size:17px; }
+  .calc-out{ text-align:left; }
+  .calc-total{ font-family:"Orbitron",sans-serif; font-weight:800; font-size:30px; line-height:1.1; color:#fff; }
+  .calc-note{ font-size:13.5px; color:var(--ink-2); margin-top:2px; }
+  .free-badge{
+    display:none; margin-top:6px; font-size:13px; font-weight:700; color:#0d1a02; background:var(--acid);
+    border-radius:999px; padding:4px 11px; width:fit-content; box-shadow:0 0 14px rgba(198,255,61,.5);
+  }
+  .free-badge.show{ display:block; animation:badge-pop .35s ease; }
+  @keyframes badge-pop{ from{ transform:scale(.8);} to{ transform:scale(1);} }
+
+  /* AI automation */
+  .steps{ list-style:none; margin:0; padding:0; counter-reset:step; position:relative; }
+  .steps::before{
+    content:""; position:absolute; left:25px; top:12px; bottom:12px; width:2px;
+    background:linear-gradient(180deg, var(--cyan), var(--violet), var(--magenta));
+    opacity:.45;
+  }
+  .steps li{ display:grid; grid-template-columns:52px 1fr; gap:16px; padding:16px 0; position:relative; }
+  .step-num{
+    font-family:"JetBrains Mono",monospace; font-weight:700; font-size:15px; z-index:1;
+    width:52px; height:52px; border-radius:14px; display:grid; place-items:center;
+    background:#0a0a22; color:var(--magenta); border:1.5px solid var(--magenta);
+    box-shadow:0 0 16px rgba(255,43,214,.30);
+    animation:step-pulse 3.4s ease-in-out infinite;
+  }
+  .steps li:nth-child(2) .step-num{ animation-delay:-.8s; }
+  .steps li:nth-child(3) .step-num{ animation-delay:-1.6s; }
+  .steps li:nth-child(4) .step-num{ animation-delay:-2.4s; }
+  @keyframes step-pulse{ 0%,100%{ box-shadow:0 0 10px rgba(255,43,214,.22);} 50%{ box-shadow:0 0 22px rgba(255,43,214,.5);} }
+  .steps h3{ margin:4px 0 4px; font-size:18px; font-family:"Orbitron",sans-serif; font-weight:700; }
+  .steps p{ margin:0; color:var(--ink-2); font-size:15.5px; }
+  .steps .now{
+    display:inline-block; margin-left:8px; vertical-align:2px;
+    font-family:"Public Sans",sans-serif; font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+    background:var(--magenta); color:#fff; border-radius:999px; padding:3px 9px;
+    box-shadow:var(--glow-m);
+  }
+  .learning-tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .learning-tags span{
+    background:rgba(139,92,255,.10); border:1px solid var(--line-2); border-radius:999px;
+    padding:8px 14px; font-size:14px; font-weight:600; color:var(--ink-2);
+    transition:transform .15s, color .2s, border-color .2s;
+  }
+  .learning-tags span:hover{ transform:translateY(-2px); color:var(--ink); border-color:var(--violet); }
+
+  /* Domains */
+  .domain-rows{ display:grid; gap:12px; }
+  .domain-row{
+    background:rgba(10,10,30,.85); border:1px solid var(--line-2); border-radius:var(--radius);
+    padding:20px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between;
+    position:relative; overflow:hidden; transition:border-color .25s, box-shadow .25s;
+  }
+  .domain-row::after{
+    content:""; position:absolute; top:0; left:-70%; width:45%; height:100%;
+    background:linear-gradient(100deg, transparent, rgba(0,229,255,.10), transparent);
+    transform:skewX(-18deg); animation:holo-sweep 5.5s ease-in-out infinite;
+  }
+  .domain-row:nth-child(2)::after{ animation-delay:-2.7s; }
+  @keyframes holo-sweep{ 0%,55%{ left:-70%; } 90%,100%{ left:130%; } }
+  .domain-row:hover{ border-color:var(--violet); box-shadow:0 0 22px rgba(139,92,255,.35); }
+  .domain-row .dname{ font-family:"JetBrains Mono",monospace; font-weight:700; font-size:clamp(19px,4.5vw,24px); letter-spacing:-.01em; color:#fff; }
+  .domain-row .drole{ color:var(--ink-2); font-size:15px; margin:3px 0 0; max-width:520px; }
+  .domain-row .tag{
+    font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase;
+    border-radius:999px; padding:5px 11px; flex:none;
+  }
+  .tag-live{ background:var(--acid); color:#131a02; box-shadow:0 0 12px rgba(198,255,61,.45); }
+  .tag-held{ background:rgba(0,229,255,.08); color:var(--ink-2); border:1px solid var(--line); }
+  .ipfs-note{
+    margin-top:16px; border-radius:var(--radius); padding:18px 20px;
+    background:linear-gradient(140deg, rgba(20,10,46,.95), rgba(6,20,34,.95));
+    border:1px solid var(--line-2); color:var(--ink-2); font-size:15px; line-height:1.6;
+  }
+  .ipfs-note strong{ color:#fff; }
+  .ipfs-note code{ font-family:"JetBrains Mono",monospace; font-size:13.5px; background:rgba(0,229,255,.12); padding:2px 7px; border-radius:6px; color:var(--cyan); }
+
+  footer{
+    margin-top:56px; border-top:1px solid var(--line);
+    padding:26px 0 42px; color:var(--ink-3); font-size:14px;
+  }
+  .foot-flex{ display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between; align-items:center; }
+  footer .fname{ font-family:"Orbitron",sans-serif; font-weight:800; font-size:18px; color:var(--ink); text-transform:uppercase; letter-spacing:.03em; }
+  footer a{ font-weight:600; }
+  .toast{
+    position:fixed; left:50%; bottom:22px; transform:translate(-50%, 80px);
+    background:#0a0a22; color:var(--cyan); border:1px solid var(--cyan); font-weight:600; font-size:14.5px;
+    padding:12px 20px; border-radius:999px; box-shadow:var(--glow-c);
+    transition:transform .25s ease; z-index:70; pointer-events:none;
+  }
+  .toast.show{ transform:translate(-50%, 0); }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *, *::before, *::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+    .rv{ opacity:1; transform:none; }
+    .toast{ transition:none; }
+  }
+
+  /* ---------- Multi-page nav + page views ---------- */
+  .site-nav{
+    position:sticky; top:10px; z-index:50;
+    display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+    background:rgba(7,7,22,.88); border:1px solid var(--line); border-radius:14px;
+    padding:10px 12px; margin:14px 0 6px; backdrop-filter:blur(10px);
+    box-shadow:var(--shadow);
+  }
+  .site-nav .brand{ font-family:"Orbitron",sans-serif; font-weight:800; font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink); margin-right:6px; white-space:nowrap; }
+  .site-nav .brand span{ color:var(--cyan); }
+  .nav-links{ display:flex; flex-wrap:wrap; gap:6px; }
+  .nav-link{
+    text-decoration:none; font-weight:700; font-size:13.5px; color:var(--ink-2);
+    border:1px solid transparent; border-radius:999px; padding:9px 13px; min-height:40px;
+    display:inline-flex; align-items:center;
+  }
+  .nav-link:hover{ color:var(--ink); border-color:var(--line); }
+  .nav-link[aria-current="page"]{ background:var(--cyan); color:#02131a; border-color:var(--cyan); box-shadow:var(--glow-c); }
+  .nav-link.evo-link[aria-current="page"]{ background:var(--acid); border-color:var(--acid); box-shadow:0 0 16px rgba(198,255,61,.45); }
+  .page{ display:none; }
+  .page.active{ display:block; animation:page-in .45s ease; }
+  @keyframes page-in{ from{ opacity:0; transform:translateY(10px);} to{ opacity:1; transform:none;} }
+  .page-hero{ padding:38px 0 4px; max-width:760px; }
+  .page-hero h2{ margin-bottom:10px; }
+  .page-hero .lede{ color:var(--ink-2); font-size:17px; margin:0 0 18px; }
+  .page-hero .lede strong{ color:var(--ink); }
+  .crumb{ font-family:"JetBrains Mono",monospace; font-size:12px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--magenta); margin:0 0 10px; }
+  /* ---------- Evolution timeline ---------- */
+  .evo-list{ position:relative; display:grid; gap:18px; margin-top:8px; }
+  .evo-list::before{ content:""; position:absolute; left:19px; top:14px; bottom:14px; width:2px; background:linear-gradient(180deg,var(--cyan),var(--violet),var(--magenta),var(--acid)); opacity:.5; }
+  .evo-card{ position:relative; margin-left:52px; background:linear-gradient(165deg, rgba(16,16,44,.92), rgba(8,8,22,.94)); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; }
+  .evo-card.current{ border-color:var(--acid); box-shadow:0 0 22px rgba(198,255,61,.25), var(--shadow); }
+  .evo-dot{ position:absolute; left:-52px; top:22px; width:40px; height:40px; border-radius:50%; display:grid; place-items:center; font-family:"JetBrains Mono",monospace; font-weight:700; font-size:12px; background:#0a0a22; color:var(--cyan); border:1.5px solid var(--cyan); box-shadow:var(--glow-c); z-index:1; }
+  .evo-card:nth-child(2) .evo-dot{ color:var(--magenta); border-color:var(--magenta); box-shadow:var(--glow-m); }
+  .evo-card:nth-child(3) .evo-dot{ color:#b79aff; border-color:var(--violet); box-shadow:0 0 16px rgba(139,92,255,.4); }
+  .evo-card:nth-child(4) .evo-dot{ color:var(--acid); border-color:var(--acid); box-shadow:0 0 16px rgba(198,255,61,.4); }
+  .evo-card:nth-child(5) .evo-dot{ color:var(--amber); border-color:var(--amber); box-shadow:0 0 16px rgba(255,176,46,.4); }
+  .evo-card:nth-child(6) .evo-dot{ color:var(--acid); border-color:var(--acid); box-shadow:0 0 16px rgba(198,255,61,.45); }
+  .evo-card img{ width:100%; height:180px; object-fit:cover; filter:saturate(1.3); }
+  .evo-body{ padding:18px 20px 20px; }
+  .evo-meta{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:8px; }
+  .evo-date{ font-family:"JetBrains Mono",monospace; font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-3); }
+  .evo-badge{ font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 10px; background:rgba(0,229,255,.1); color:var(--cyan); border:1px solid var(--line); }
+  .evo-badge.here{ background:var(--acid); color:#131a02; border-color:var(--acid); }
+  .evo-body h3{ font-family:"Orbitron",sans-serif; font-size:20px; font-weight:700; margin:0 0 8px; text-transform:uppercase; }
+  .evo-body p{ margin:0 0 10px; color:var(--ink-2); font-size:15.5px; }
+  .evo-body ul{ margin:0; padding-left:18px; color:var(--ink-2); font-size:15px; display:grid; gap:5px; }
+  .evo-body li strong{ color:var(--ink); }
+  .evo-note{ margin-top:18px; border:1px dashed rgba(198,255,61,.4); border-radius:var(--radius); padding:16px 18px; color:var(--ink-2); font-size:15px; background:rgba(14,14,40,.7); }
+  .evo-note strong{ color:var(--ink); }
+  @media (max-width:560px){ .evo-card{ margin-left:44px; } .evo-dot{ left:-44px; width:34px; height:34px; } .evo-list::before{ left:16px; } }
+</style>
+</head>
+<body>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+  <div class="scanlines"></div>
 </div>
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+<div class="wrap">
+  <nav class="site-nav" aria-label="Site pages">
+    <span class="brand">Ferley <span>Surten</span></span>
+    <div class="nav-links">
+      <a class="nav-link" href="#/home" data-route="home">Home</a>
+      <a class="nav-link" href="#/fridge-cigs" data-route="fridge-cigs">Fridge Cigs</a>
+      <a class="nav-link" href="#/ai" data-route="ai">AI Automation</a>
+      <a class="nav-link" href="#/domains" data-route="domains">Domains</a>
+      <a class="nav-link evo-link" href="#/evolution" data-route="evolution">Evolution ✦</a>
+    </div>
+  </nav>
+
+
+  <main id="app-main">
+  <div class="page active" data-page="home" id="page-home">
+  <!-- Samurai gateway hero -->
+  <section class="hero-stage" id="hero-stage" aria-label="Ferley Surten — the gateway">
+    <div class="hero-gl" id="hero-gl"></div>
+
+    <div class="hero-photo" id="hero-photo" hidden>
+      <div class="ph-backdrop" aria-hidden="true"><div class="ph-nebula"></div><div class="ph-ring"></div></div>
+      <div class="ph-wrap">
+        <div class="ph-fig" id="hero-photo-fig">
+          <img data-img="__IMG0" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Mecha-samurai in white and red armour holding a katana, a glowing red portal ring behind him" width="1536" height="2048" fetchpriority="high" />
+          <span class="ph-eye l"></span><span class="ph-eye r"></span>
+          <span class="ph-beam l"></span><span class="ph-beam r"></span>
+          <span class="ph-hit"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-loader hglass" id="hero-loader" role="status" aria-label="Loading the samurai model">
+      <div class="lring"></div>
+      <p class="llabel">LOADING THE SAMURAI</p>
+      <div class="ltrack"><span class="lfill" id="hero-load-fill"></span></div>
+      <p class="lpct" id="hero-load-pct">0%</p>
+    </div>
+
+    <div class="hero-scanwash" aria-hidden="true"><div class="hero-scanband" id="hero-scanband"></div></div>
+
+    <div class="hero-ui" id="hero-ui">
+      <div class="hero-copy hglass">
+        <div class="domain-bar">
+          <div class="domain-pill">
+            <span class="dot" aria-hidden="true"></span>
+            ferleysurten.nft
+            <button class="copy-btn" type="button" data-copy="ferleysurten.nft">Copy</button>
+          </div>
+          <p class="also-owns">also owns <strong>ferleysurten.dao</strong></p>
+        </div>
+
+        <p class="hero-tag">// Personal hub — Projects · Web3</p>
+        <h1>Ferley<br /><span class="surten">Surten</span></h1>
+
+        <div class="intro">
+          <p>I'm Brandon — <strong>Ferley Surten</strong> online. I run <strong>Fridge Cigs UK</strong> under <strong>Shift Work Labs</strong>, and I'm building <strong>AI automation for real businesses</strong> — a <strong>27-agent Restaurant Agent System now live</strong>, with reviews and demand forecasting running every day.</p>
+          <div class="quick-links">
+            <a class="btn btn-primary" href="https://headless-kvyqagqwual-ferleys-1407.wix-site-host.com/#cases">Shop Fridge Cigs UK →</a>
+            <a class="btn btn-ghost" href="#/home" data-scrollto="projects">Enter the projects ↓</a>
+          </div>
+        </div>
+        <p class="hero-hint"><b>Tap him</b> — katana draw · move to track</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gate bar: step through the portal into each page -->
+  <nav class="gate-bar" aria-label="Enter a page">
+    <a class="gate" href="#/fridge-cigs"><span class="gate-num">01</span> Fridge Cigs <span class="gate-arr">→</span></a>
+    <a class="gate" href="#/ai"><span class="gate-num">02</span> AI Automation <span class="gate-arr">→</span></a>
+    <a class="gate" href="#/domains"><span class="gate-num">03</span> Domains <span class="gate-arr">→</span></a>
+    <a class="gate" href="#/evolution"><span class="gate-num">04</span> Evolution <span class="gate-arr">→</span></a>
+  </nav>
+
+  <!-- Ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker-track">
+      <span>Fridge Cigs UK <b>£14.00 / case · promo to 30 Dec</b></span><span><i>◆</i></span>
+      <span>Restaurant Agent System <b>27 agents · live</b></span><span><i>◆</i></span>
+      <span>Reviews Agent <b>daily digest live</b></span><span><i>◆</i></span>
+      <span>Demand Forecaster <b>running · self-scoring weekly</b></span><span><i>◆</i></span>
+      <span>ferleysurten<b>.nft</b></span><span><i>◆</i></span>
+      <span>Royal Mail Tracked 48 <b>£7.50–£24</b></span><span><i>◆</i></span>
+      <span>ferleysurten<b>.dao</b> — held in reserve</span><span><i>◆</i></span>
+      <span>Dispatched <b>within 24 hours</b></span><span><i>◆</i></span>
+    </div>
+  </div>
+
+  <!-- Facts -->
+  <dl class="facts rv">
+    <div class="fact">
+      <dt>Projects</dt>
+      <dd>Live systems<small>Shop · Restaurant AI · Web3</small></dd>
+    </div>
+    <div class="fact">
+      <dt>Runs</dt>
+      <dd>Fridge Cigs UK<small>Rare Monster cases, UK stock</small></dd>
+    </div>
+    <div class="fact">
+      <dt>Now live</dt>
+      <dd>27 restaurant agents<small>8 departments · Reviews + Forecaster running</small></dd>
+    </div>
+    <div class="fact">
+      <dt>Web3 home</dt>
+      <dd>ferleysurten.nft<small>This page — static &amp; IPFS-ready</small></dd>
+    </div>
+  </dl>
+
+  <!-- Projects overview -->
+  <section id="projects" aria-labelledby="proj-h">
+    <div class="sec-head rv">
+      <span class="sec-num">00</span>
+      <h2 id="proj-h">The projects</h2>
+    </div>
+    <p class="sec-lede rv">The shop is still running — but the centre of gravity has shifted. The AI work is no longer just learning: <strong>it's live in a real restaurant</strong>. Each project has its own page — <strong>tap a card</strong> to step through the portal and open it.</p>
+
+    <div class="proj-grid">
+      <a class="proj-card tilt" href="#/fridge-cigs">
+        <span class="proj-tag">01</span>
+        <div class="proj-visual"><div class="floaty"><div class="mini-can" aria-hidden="true"></div></div></div>
+        <h3>Fridge Cigs UK</h3>
+        <p>Rare and imported Monster Energy, sold as sealed 12-can cases at £14.00 — promo price to 30 Dec 2026 (usually £15.99). Five flavours in rotation, dispatched within 24 hours.</p>
+        <span class="proj-link">Open the shop file →</span>
+      </a>
+      <a class="proj-card mag tilt" href="#/ai">
+        <span class="proj-tag">02</span>
+        <div class="proj-visual"><div class="floaty d1"><div class="mini-core" aria-hidden="true"><span class="diamond"></span><span class="diamond inner"></span><span class="orbit-dot"></span></div></div></div>
+        <h3>AI Automation</h3>
+        <p>From learning to live systems: a 27-agent Restaurant Agent System across 8 departments — Reviews Agent live with a daily digest, Demand Forecaster running and self-scoring weekly — plus Agent Command, a wine pairing suite and the voice booking agent.</p>
+        <span class="proj-link">See what's live →</span>
+      </a>
+      <a class="proj-card vio tilt" href="#/domains">
+        <span class="proj-tag">03</span>
+        <div class="proj-visual"><div class="floaty d2"><div class="mini-portal" aria-hidden="true"></div></div></div>
+        <h3>Web3 Domains</h3>
+        <p>ferleysurten.nft — this hub — and ferleysurten.dao in reserve. Names owned outright as NFTs, no yearly renewal.</p>
+        <span class="proj-link">Enter the portal →</span>
+      </a>
+    </div>
+  </section>
+
+  </div><!-- /page-home -->
+  <div class="page" data-page="fridge-cigs" id="page-fridge" hidden>
+    <div class="page-hero">
+      <p class="crumb">Page 01 · Shop</p>
+      <h2>Fridge Cigs UK — the shop page</h2>
+      <p class="lede">Everything about the cases in one place: <strong>price, flavours, dispatch and the case calculator</strong>. Checkout itself still happens on the main Wix shop — this page points you there.</p>
+      <a class="btn btn-ghost" href="#/home">← Back to home</a>
+    </div>
+  <!-- Fridge Cigs -->
+  <section id="shop" aria-labelledby="shop-h">
+    <div class="sec-head rv">
+      <span class="sec-num">01</span>
+      <h2 id="shop-h">Fridge Cigs UK</h2>
+    </div>
+    <p class="sec-lede rv">Rare, limited-edition and international <strong>Monster Energy</strong> — sold the simple way: <strong>sealed 12-can cases only</strong>, held in UK stock, no single cans, no messing about.</p>
+
+    <div class="split">
+      <figure class="rv">
+        <img data-img="__IMG1" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Illustration of a sealed case of colourful energy drink cans in purple, pink, yellow and orange" />
+      </figure>
+      <div class="rv rv-d1">
+        <div class="price-row">
+          <span class="price">£14.00</span>
+          <span class="price-note">per sealed 12-can case · promo to 30 Dec 2026 (usually £15.99)</span>
+        </div>
+        <ul class="ticks">
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Dispatched within 24 hours</strong> from UK inventory</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Royal Mail Tracked 48</strong> — £7.50 for 1 case, £12 for 2, £19.50 for 3, £24 for 4+ cases</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Free Local Drop-Off</strong> in EH44, TD3 &amp; TD15 — email <a href="mailto:contact@fridgecigs.uk">contact@fridgecigs.uk</a> to arrange</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Delivery &amp; returns</strong> — full details live on the <a href="https://www.fridgecigs.uk/delivery/index.html">delivery page</a></span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Five flavours in rotation</strong> — when a flavour's gone, it's gone</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>Checkout, payment and stock live on the main shop — this hub just points you there</span></li>
+        </ul>
+        <a class="btn btn-primary" href="https://headless-kvyqagqwual-ferleys-1407.wix-site-host.com/#cases">See the cases &amp; buy →</a>
+
+        <div class="calc" aria-label="Case price calculator">
+          <div>
+            <label id="qty-label">How many cases?</label>
+            <div class="qty" role="group" aria-labelledby="qty-label">
+              <button class="qty-btn" type="button" id="qty-minus" aria-label="One fewer case">−</button>
+              <span class="qty-val" id="qty-val">1</span>
+              <button class="qty-btn" type="button" id="qty-plus" aria-label="One more case">+</button>
+            </div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-total" id="calc-total">£21.50</div>
+            <div class="calc-note" id="calc-note">1 case · £14.00 + £7.50 Royal Mail Tracked 48</div>
+            <div class="free-badge" id="free-badge">Free Local Drop-Off in EH44 · TD3 · TD15</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flavours rv">
+      <h3>Flavours in rotation</h3>
+      <p class="sub">Tap a flavour for the short version. All five are sold as sealed 12-can cases at £14.00 until 30 Dec 2026 (usually £15.99).</p>
+      <div class="flavour-grid" id="flavour-grid"></div>
+      <div class="flavour-detail" id="flavour-detail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  </div><!-- /page-fridge -->
+  <div class="page" data-page="ai" id="page-ai" hidden>
+    <div class="page-hero">
+      <p class="crumb">Page 02 · Live systems</p>
+      <h2>AI automation — live in a real restaurant</h2>
+      <p class="lede">From learning in public to running in production: <strong>27 agents built, Reviews and Forecasting live</strong>, and a command front end to run it all from.</p>
+      <a class="btn btn-ghost" href="#/home">← Back to home</a>
+    </div>
+  <!-- AI automation -->
+  <section id="automation" aria-labelledby="auto-h">
+    <div class="sec-head rv">
+      <span class="sec-num mag">02</span>
+      <h2 id="auto-h">AI automation</h2>
+    </div>
+    <p class="sec-lede rv">This started as the skill to learn — now it's a working system. The <strong>Restaurant Agent System</strong> is built for real hospitality operations: <strong>27 agents across 8 departments</strong>, each with its own rulebook and triggers, fed by real sales and booking data. It's the service-first model in action — prove it in a live venue, then productise what works.</p>
+
+    <div class="split">
+      <div class="rv">
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <h3>Learn the skill<span class="now">Foundation done</span></h3>
+              <p>AI automation was the high-value skill to prioritise — ahead of growing the shop or starting a second income stream. That learning is now applied daily in live systems.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <h3>Service first — in a real restaurant<span class="now">Live now</span></h3>
+              <p>The Restaurant Agent System is the service in action: 27 agents across 8 departments, each built with a rulebook and triggers, working from real bookings, sales and guest data — not demos.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <h3>Productise what's proven</h3>
+              <p>Agent Command is the front end for running the agents day to day. The wine pairing app suite packages hospitality knowledge the same way — a repeatable product other venues can use.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <div>
+              <h3>Then teach</h3>
+              <p>Turn the know-how itself into the product — selling what I know, not another shop selling other products. That's still the long game, now with live proof behind it.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="learning-tags" aria-label="Now working with">
+          <span>Restaurant agents · 27 / 8 depts</span>
+          <span>Reviews Agent — live</span>
+          <span>Demand Forecaster</span>
+          <span>Agent Command</span>
+          <span>Wine pairing suite</span>
+          <span>Voice booking · Vapi</span>
+          <span>Live sales + booking data</span>
+        </div>
+      </div>
+      <figure class="rv rv-d1">
+        <img data-img="__IMG2" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Illustration of a desk at night with a laptop showing a workflow diagram, a notebook of checklists and a coffee, overlooking pine forest hills" />
+      </figure>
+    </div>
+
+    <div class="flavours rv" style="margin-top:26px;">
+      <h3>Now live &amp; building</h3>
+      <p class="sub">The automation work as it stands on 22 Dec 2026 — built, running, and fed by real venue data.</p>
+      <ul class="ticks">
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Restaurant Agent System — 27 agents, 8 departments.</strong> All built with rulebooks and triggers, designed to run a restaurant's back office as a team of specialists rather than one generic chatbot.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Reviews Agent — live first.</strong> Watching reviews and sending a daily digest, so nothing a guest says slips past unnoticed.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Demand Forecaster — running.</strong> Forecasting covers from real booking and sales history, then scoring itself weekly against what actually happened. Fed by live sales and booking exports.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Agent Command.</strong> The front end for the system — one place to see what the agents are doing and steer them.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Wine Pairing App Suite.</strong> Hospitality knowledge productised: pairing logic built from real service experience in wines, cocktails and food pairing.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Voice Booking Agent — Mercer Building case study.</strong> A demo phone booking agent for a solo building company: when the owner is busy on site, the agent answers, books a site visit and logs it. Built with <strong>Vapi</strong>.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Shift Work Labs</strong> — the umbrella for Fridge Cigs UK and all of the AI automation work.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span><strong>Aurum — CryoCanopy.</strong> Link coming once published.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  </div><!-- /page-ai -->
+  <div class="page" data-page="domains" id="page-domains" hidden>
+    <div class="page-hero">
+      <p class="crumb">Page 03 · Web3</p>
+      <h2>Domains — the Web3 page</h2>
+      <p class="lede">Names owned outright: <strong>ferleysurten.nft</strong> for this hub, <strong>ferleysurten.dao</strong> held for a future project — plus <strong>shiftworklabs.net</strong>, live now as the Shift Work Labs home.</p>
+      <a class="btn btn-ghost" href="#/home">← Back to home</a>
+    </div>
+  <!-- Domains -->
+  <section id="domains" aria-labelledby="dom-h">
+    <div class="sec-head rv">
+      <span class="sec-num vio">03</span>
+      <h2 id="dom-h">My domains</h2>
+    </div>
+    <p class="sec-lede rv">The Ferley Surten names are mine outright — they're Unstoppable Domains, held as NFTs in my wallet. <strong>No yearly renewal</strong>, and each one doubles as a wallet name as well as a website address. <strong>shiftworklabs.net</strong> is the Web2 home of Shift Work Labs, live now, with .co.uk and .com also held.</p>
+
+    <div class="domain-rows">
+      <div class="domain-row rv">
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span class="dname">ferleysurten.nft</span>
+            <span class="tag tag-live">This hub</span>
+          </div>
+          <p class="drole">My main personal home on Web3 — creator / identity name. Everything I'm building lives under this one: the shop, the automation work, and whatever comes next.</p>
+        </div>
+        <button class="copy-btn" type="button" data-copy="ferleysurten.nft">Copy name</button>
+      </div>
+      <div class="domain-row rv rv-d1">
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span class="dname">ferleysurten.dao</span>
+            <span class="tag tag-held">Held in reserve</span>
+          </div>
+          <p class="drole">The community / project name. Kept back for a future project or group venture that needs its own home, rather than my personal one.</p>
+        </div>
+        <button class="copy-btn" type="button" data-copy="ferleysurten.dao">Copy name</button>
+      </div>
+      <div class="domain-row rv rv-d2">
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span class="dname">shiftworklabs.net</span>
+            <span class="tag tag-live">Live</span>
+          </div>
+          <p class="drole">Shift Work Labs — the umbrella for Fridge Cigs UK and the AI automation work. Live now at shiftworklabs.net (also at ferleysurten.github.io/shiftworklabs/). shiftworklabs.co.uk and shiftworklabs.com are also held.</p>
+        </div>
+        <button class="copy-btn" type="button" data-copy="shiftworklabs.net">Copy name</button>
+      </div>
+    </div>
+
+    <div class="ipfs-note rv">
+      <strong>How this page lives on IPFS:</strong> it's a single static file with page views inside it (Home / Fridge Cigs / AI / Domains / Evolution, routed with #/ links) — no server, no database. Upload it to IPFS, get a content hash (<code>CID</code>), pin it so a copy stays online, then point <code>ferleysurten.nft</code> at that CID in the Unstoppable Domains dashboard. Update the page, get a new CID, update the pointer — the name stays the same. It opens natively in Brave and Opera, and anywhere else through an IPFS gateway. <strong>Posting this page to IPFS does not affect crypto:</strong> ferleysurten.nft can still receive crypto afterwards — the website IPFS record is separate from the crypto address records. Next step (10 Dec): pin this version and point ferleysurten.nft at its CID.
+    </div>
+  </section>
+
+  </div><!-- /page-domains -->
+  <div class="page" data-page="evolution" id="page-evolution" hidden>
+    <div class="page-hero">
+      <p class="crumb">Page 04 · History</p>
+      <h2>Evolution</h2>
+      <p class="lede">How this hub got here — <strong>six versions, 5–22 Dec 2026</strong>. No extra domain needed: this timeline lives on the same site, and every earlier version is kept as a previous build of this page, so the story stays attached to the site itself.</p>
+      <a class="btn btn-ghost" href="#/home">← Back to home</a>
+    </div>
+    <section aria-labelledby="evo-h" style="padding-top:18px;">
+      <h3 id="evo-h" class="sr-only" style="position:absolute;left:-9999px;">Version timeline</h3>
+      <div class="evo-list">
+        <article class="evo-card rv">
+          <span class="evo-dot" aria-hidden="true">v1</span>
+          <img data-img="__IMG3" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Forest trail artwork used as the hero image on the original v1 hub" />
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">5 Dec 2026</span><span class="evo-badge">The original</span></div>
+            <h3>v1 — The clean one-pager</h3>
+            <p>Where it started: a single static page for Ferley Surten with a trail hero, Fridge Cigs UK and AI automation sections, and the domains listed underneath.</p>
+            <ul>
+              <li><strong>Layout:</strong> one long page, everything in a single scroll</li>
+              <li><strong>Look:</strong> calm, clean, photo-led — before any 3D</li>
+              <li><strong>Job:</strong> prove the hub works and is IPFS-ready</li>
+            </ul>
+          </div>
+        </article>
+        <article class="evo-card rv">
+          <span class="evo-dot" aria-hidden="true">v2</span>
+          <img data-img="__IMG1" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Colourful energy drink cans artwork representing the v2 3D can rebuild" />
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">6 Dec 2026</span><span class="evo-badge">3D scroll</span></div>
+            <h3>v2 — The 3D scroll rebuild</h3>
+            <p>Inspired by the Dora / AirPods-style sites: a big 3D can floating and rotating as you scrolled, changing colour as the flavours changed.</p>
+            <ul>
+              <li><strong>New:</strong> scroll-driven 3D stage with a flavour-changing can</li>
+              <li><strong>Kept:</strong> £15.99 a case, five flavours, case calculator</li>
+              <li><strong>Lesson:</strong> the movement worked — so it deserved to go further</li>
+            </ul>
+          </div>
+        </article>
+        <article class="evo-card rv">
+          <span class="evo-dot" aria-hidden="true">v3</span>
+          <img data-img="__IMG2" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="Desk at night with workflow artwork representing the v3 cyber overhaul" />
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">6 Dec 2026</span><span class="evo-badge">Cyber overhaul</span></div>
+            <h3>v3 — The cyber universe</h3>
+            <p>A complete reimagining: near-black with neon cyan, magenta and violet, and a different 3D object for every project — not just the can. Everything on the page started moving.</p>
+            <ul>
+              <li><strong>Can</strong> for Fridge Cigs · <strong>neural core</strong> for AI · <strong>portal ring</strong> for the domains</li>
+              <li><strong>Added:</strong> ticker, animated grid, glow orbs, tilting project cards</li>
+              <li><strong>Follow-up edit:</strong> location / hometown wording stripped back — this is a projects hub, not a hometown page</li>
+            </ul>
+          </div>
+        </article>
+        <article class="evo-card rv">
+          <span class="evo-dot" aria-hidden="true">v4</span>
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">6 Dec 2026</span><span class="evo-badge">Multi-page</span></div>
+            <h3>v4 — Multi-page + Evolution</h3>
+            <p>The current version. The one long page is split into proper pages with their own space to breathe, and this Evolution page is added so the journey stays visible instead of being overwritten.</p>
+            <ul>
+              <li><strong>Home</strong> — intro, 3D universe and project overview</li>
+              <li><strong>Fridge Cigs</strong> — flavours, price and calculator on their own page</li>
+              <li><strong>AI Automation</strong> and <strong>Domains</strong> — each on their own page</li>
+              <li><strong>Evolution</strong> — this timeline, v1 → v4</li>
+            </ul>
+          </div>
+        </article>
+        <article class="evo-card rv">
+          <span class="evo-dot" aria-hidden="true">v5</span>
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">9 Dec 2026</span><span class="evo-badge">Prices &amp; domains</span></div>
+            <h3>v5 — Prices, projects &amp; domains, current</h3>
+            <p>Facts brought up to date on 9 Dec: the £14 promo, Royal Mail Tracked 48 shipping, Free Local Drop-Off, the voice booking agent, Shift Work Labs and Aurum — plus shiftworklabs.net live.</p>
+            <ul>
+              <li><strong>Fridge Cigs:</strong> £14 a case to 30 Dec 2026 (usually £15.99), shipping £7.50 / £12 / £19.50 / £24, delivery page live</li>
+              <li><strong>AI:</strong> Voice Booking Agent (Mercer Building, Vapi), Shift Work Labs, Aurum — CryoCanopy</li>
+              <li><strong>Domains:</strong> shiftworklabs.net live; IPFS pin + pointer still to come</li>
+            </ul>
+          </div>
+        </article>
+        <article class="evo-card current rv">
+          <span class="evo-dot" aria-hidden="true">v6</span>
+          <div class="evo-body">
+            <div class="evo-meta"><span class="evo-date">22 Dec 2026</span><span class="evo-badge here">You are here</span></div>
+            <h3>v6 — Automation goes live</h3>
+            <p>The hub catches up with the work: AI automation is no longer framed as learning in progress. The Restaurant Agent System, its live agents and the data behind them are now the headline.</p>
+            <ul>
+              <li><strong>Restaurant Agent System:</strong> 27 agents across 8 departments, all built with rulebooks and triggers</li>
+              <li><strong>Live:</strong> Reviews Agent with daily digest · Demand Forecaster running with weekly self-scoring</li>
+              <li><strong>Also new:</strong> Agent Command front end and the wine pairing app suite</li>
+              <li><strong>Data:</strong> live sales and booking exports feeding the Forecaster</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="evo-note rv"><strong>How the versions are kept:</strong> each rebuild of this hub is saved as a previous build, so v1–v3 aren't lost when a new version ships. This page is the public record of them — what changed, when, and why. When v6 happens, it gets added at the bottom of this timeline.</div>
+    </section>
+  </div><!-- /page-evolution -->
+  </main>
+  <footer>
+    <div class="foot-flex">
+      <span class="fname">Ferley Surten</span>
+      <span><a href="#/fridge-cigs">Fridge Cigs</a> · <a href="#/ai">AI automation</a> · <a href="#/domains">Domains</a> · <a href="#/evolution">Evolution</a></span>
+      <a href="https://headless-kvyqagqwual-ferleys-1407.wix-site-host.com/#cases">Fridge Cigs UK — shop the cases</a>
+      <span>Last updated: 22 Dec 2026</span>
+    </div>
+  </footer>
 </div>
-<div class="ticker"><span>FRIDGE CIGS UK — £14.00 PER CASE (WAS £15.99, ENDS 30 DEC) — ROYAL MAIL TRACKED 48: 1 CASE £7.50, 2 CASES £12.00, 3 CASES £19.50, 4+ CASES £24.00 — AI AUTOMATION — LEARN → SERVICE → PRODUCTISE → TEACH — FERLEYSURTEN.NFT — FERLEYSURTEN.DAO —&nbsp;</span></div>
-<div class="facts"><div><b>3</b> projects</div><div><b>5</b> flavours in rotation</div><div><b>£14.00</b> per sealed case</div><div><b>24h</b> dispatch</div><div><b>Royal Mail</b> Tracked 48 — £7.50 / £12.00 / £19.50 / £24.00</div></div>
-<section class="bio"><h2>Learning is half the product<span class="dot">.</span></h2><p>AI automation was chosen as the skill to learn — ahead of growing the shop first. Each app is picked to increase both monetary value and knowledge value: the booking agent teaches voice automation, the wine app teaches packaging expertise. The umbrella keeps that compounding in one place, project after project.</p></section>
-<section><h2>The projects<span class="dot">.</span></h2><p class="sub">Each project has its own page — and its own 3D object in the universe above.</p>
-<div class="grid">
-<article class="card"><div class="mini"><canvas data-scene="can"></canvas></div><h3>Fridge Cigs UK</h3><p>Rare, limited-edition and international Monster Energy cases, held in UK inventory. Sealed 12-can cases only — £14.00 a case (£1.17 a can, was £15.99 — promo ends 30 Dec).</p><p><a href="fridge-cigs/">Open the Fridge Cigs page →</a></p></article>
-<article class="card"><div class="mini"><canvas data-scene="core"></canvas></div><h3>AI Automation</h3><p>Learning a high-value skill by building with it. Service first, then productise, then teach — using the shop as the lab.</p><p><a href="ai-automation/">Open the AI page →</a></p></article>
-<article class="card"><div class="mini"><canvas data-scene="portal"></canvas></div><h3>Web3 Domains</h3><p>ferleysurten.nft and ferleysurten.dao — a personal Web3 identity, and the address this hub lives on.</p><p><a href="domains/">Open the Domains page →</a></p></article>
-</div></section>
-<section><h2>How this hub evolved<span class="dot">.</span></h2><p class="sub">From a clean one-pager to a 3D scroll site, to this cyber universe, to separate pages. The old versions are kept live — see the timeline.</p><p><a class="btn ghost" href="evolution/">Evolution — v1 → v4</a></p></section>
-</main>
-<footer><div class="wrap"><span>© 2026 Ferley Surten — ferleysurten.nft</span><span><a href="fridge-cigs/">Fridge Cigs</a> • <a href="ai-automation/">AI</a> • <a href="domains/">Domains</a> • <a href="evolution/">Evolution</a></span></div></footer>
+
+<div class="portal-transition" id="portal-transition" aria-hidden="true">
+  <div class="pt-veil"></div>
+  <div class="pt-ring"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+<script src="assets/three.min.js"></script>
+<script src="assets/meshopt_decoder.js"></script>
 <script>
-// Ferley Surten hub — shared behaviour. No external JS dependency.
-// Canvas scenes are drawn procedurally so the site works offline / on IPFS.
 (function(){
-"use strict";
-var $=function(s,c){return (c||document).querySelector(s)};
-var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
-// Scroll progress
-var prog=$("#progress");
-function onScroll(){if(!prog)return;var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;prog.style.width=(max>0?(h.scrollTop/max)*100:0)+"%";}
-document.addEventListener("scroll",onScroll,{passive:true});onScroll();
-// Copy buttons
-$$(".copy").forEach(function(b){b.addEventListener("click",function(){var t=b.getAttribute("data-copy")||"";var done=function(){var o=b.textContent;b.textContent="Copied ✓";setTimeout(function(){b.textContent=o;},1600);};
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback();});}else{fallback();}
-function fallback(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}document.body.removeChild(ta);done();}});});
-// Flavours + calculator (Fridge Cigs page)
-var flavours={
-"Viking Berry":{c:"#7c3aed",c2:"#22d3ee",label:"VIKING BERRY"},
-"Ultra Vice Guava":{c:"#ec4899",c2:"#facc15",label:"ULTRA VICE GUAVA"},
-"Lando Norris Edition":{c:"#f97316",c2:"#22d3ee",label:"LANDO NORRIS"},
-"Aussie Lemonade":{c:"#facc15",c2:"#22d3ee",label:"AUSSIE LEMONADE"},
-"Mango Loco":{c:"#f59e0b",c2:"#ec4899",label:"MANGO LOCO"}};
-var currentFlavour="Viking Berry";
-$$(".chip").forEach(function(ch){ch.addEventListener("click",function(){currentFlavour=ch.getAttribute("data-flavour")||currentFlavour;
-$$(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===ch?"true":"false");});
-var el=$("#flavour-name");if(el)el.textContent=currentFlavour;});});
-var qty=3;
-function renderCalc(){var q=$("#qty");if(q)q.textContent=qty;var t=$("#calc-total");if(t)t.textContent="£"+(qty*14.00).toFixed(2);
-var d=qty===1?7.5:qty===2?12:qty===3?19.5:24;var n=$("#calc-note");if(n)n.textContent="Royal Mail Tracked 48 — £"+d.toFixed(2)+" delivery. Cases £"+(qty*14.00).toFixed(2)+" + £"+d.toFixed(2)+" delivery = £"+(qty*14.00+d).toFixed(2)+" in total.";}
-var plus=$("#qty-plus"),minus=$("#qty-minus");
-if(plus)plus.addEventListener("click",function(){qty=Math.min(12,qty+1);renderCalc();});
-if(minus)minus.addEventListener("click",function(){qty=Math.max(1,qty-1);renderCalc();});
-renderCalc();
-// Canvas scenes
-function fit(cv){var r=cv.getBoundingClientRect();var d=Math.min(window.devicePixelRatio||1,1.5);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);return {w:cv.width,h:cv.height,d:d};}
-function drawCan(ctx,w,h,t,flav){var f=flavours[flav]||flavours["Viking Berry"];var cx=w/2,cy=h/2,kw=Math.min(w*.34,150),kh=Math.min(h*.62,230);
-ctx.save();ctx.translate(cx,cy);ctx.rotate(Math.sin(t*.0007)*.12);ctx.scale(1+Math.sin(t*.001)*.02,1);
-var g=ctx.createLinearGradient(-kw/2,0,kw/2,0);g.addColorStop(0,"#1a1a2e");g.addColorStop(.25,f.c);g.addColorStop(.55,"#e8ecff");g.addColorStop(.8,f.c2);g.addColorStop(1,"#1a1a2e");
-ctx.fillStyle=g;round(ctx,-kw/2,-kh/2,kw,kh,18);ctx.fill();
-ctx.fillStyle="rgba(255,255,255,.85)";ctx.beginPath();ctx.ellipse(0,-kh/2,kw/2,10,0,0,Math.PI*2);ctx.fill();
-ctx.fillStyle="#0a0d20";ctx.font="bold "+Math.max(13,kw*.14)+"px Orbitron, sans-serif";ctx.textAlign="center";ctx.fillText("MONSTER",0,-kh*.18);
-ctx.fillStyle=f.c;ctx.font="bold "+Math.max(11,kw*.11)+"px Orbitron, sans-serif";ctx.fillText(f.label,0,0,kw*.9);
-ctx.fillStyle="rgba(10,13,32,.85)";ctx.font=Math.max(10,kw*.08)+"px sans-serif";ctx.fillText("12 × 500ml  •  SEALED CASE",0,kh*.28);
-ctx.restore();}
-function round(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
-function drawCore(ctx,w,h,t){var cx=w/2,cy=h/2;ctx.save();ctx.translate(cx,cy);
-for(var i=0;i<9;i++){var a=t*.0004+i*(Math.PI*2/9);var r=Math.min(w,h)*.30;var x=Math.cos(a)*r,y=Math.sin(a)*r*.7;
-ctx.strokeStyle="rgba(139,92,246,.5)";ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(x,y);ctx.stroke();
-ctx.fillStyle=i%2?"#22d3ee":"#f472b6";ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fill();}
-ctx.strokeStyle="#22d3ee";ctx.lineWidth=2;ctx.beginPath();for(var k=0;k<=24;k++){var a2=k/24*Math.PI*2;var rr=Math.min(w,h)*.18+Math.sin(t*.001+k)*6;var px=Math.cos(a2)*rr,py=Math.sin(a2)*rr*.8;if(k===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);}ctx.closePath();ctx.stroke();
-ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(0,0,7,0,Math.PI*2);ctx.fill();ctx.restore();}
-function drawPortal(ctx,w,h,t){var cx=w/2,cy=h/2;ctx.save();ctx.translate(cx,cy);
-for(var i=0;i<3;i++){var r=Math.min(w,h)*(.16+i*.11);ctx.strokeStyle=i===0?"#22d3ee":i===1?"#f472b6":"#8b5cf6";ctx.lineWidth=4;ctx.globalAlpha=.85-i*.2;
-ctx.beginPath();ctx.arc(0,0,r, t*.0006+i, t*.0006+i+Math.PI*1.4);ctx.stroke();}
-ctx.globalAlpha=1;for(var j=0;j<5;j++){var a=t*.0005+j*(Math.PI*2/5);var x=Math.cos(a)*Math.min(w,h)*.38,y=Math.sin(a)*Math.min(w,h)*.38*.6;
-ctx.fillStyle="#22d3ee";ctx.fillRect(x-5,y-5,10,10);}ctx.restore();}
-function drawUniverse(ctx,w,h,t){ctx.save();ctx.translate(w*.2,h*.52);ctx.scale(.55,.55);drawCan(ctx,220,300,t,currentFlavour);ctx.restore();
-ctx.save();ctx.translate(w*.52,h*.52);ctx.scale(.55,.55);drawCore(ctx,220,300,t);ctx.restore();
-ctx.save();ctx.translate(w*.84,h*.52);ctx.scale(.55,.55);drawPortal(ctx,220,300,t);ctx.restore();}
-function tick(){$$("canvas[data-scene]").forEach(function(cv){try{var s=fit(cv);var ctx=cv.getContext("2d");if(!ctx)return;ctx.clearRect(0,0,s.w,s.h);var now=Date.now();
-var scene=cv.getAttribute("data-scene");
-if(scene==="can")drawCan(ctx,s.w,s.h,now,currentFlavour);
-else if(scene==="core")drawCore(ctx,s.w,s.h,now);
-else if(scene==="portal")drawPortal(ctx,s.w,s.h,now);
-else if(scene==="universe")drawUniverse(ctx,s.w,s.h,now);}catch(e){}});
-requestAnimationFrame(tick);}
-if($$("canvas[data-scene]").length)tick();
-})();
+  "use strict";
 
-</script><script src="assets/three.min.js"></script>
-<script src="assets/fly.js"></script>
-<script>window.FerleyFly&&FerleyFly.initHome();</script>
-</body></html>
+  var REDUCED = false;
+  try { REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){}
+
+  /* --- Copy domain names --- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  function copyText(text, btn){
+    function done(){
+      var old = btn.textContent;
+      btn.textContent = 'Copied ✓';
+      btn.classList.add('copied');
+      showToast(text + ' copied');
+      setTimeout(function(){ btn.textContent = old; btn.classList.remove('copied'); }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast(text); }
+      document.body.removeChild(ta);
+    }
+  }
+  var copyBtns = document.querySelectorAll('[data-copy]');
+  for (var i = 0; i < copyBtns.length; i++) {
+    (function(btn){
+      btn.addEventListener('click', function(){ copyText(btn.getAttribute('data-copy'), btn); });
+    })(copyBtns[i]);
+  }
+
+  /* --- Ticker: duplicate the track so the marquee loops seamlessly --- */
+  var tickerTrack = document.getElementById('ticker-track');
+  if (tickerTrack) tickerTrack.innerHTML += tickerTrack.innerHTML;
+
+  /* --- Scroll progress bar --- */
+  var progress = document.getElementById('scroll-progress');
+  var progressTicking = false;
+  function updateProgress(){
+    progressTicking = false;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    progress.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', function(){
+    if (!progressTicking) { progressTicking = true; requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  updateProgress();
+
+  /* --- Reveal on scroll --- */
+  var rvEls = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !REDUCED) {
+    var rvObs = new IntersectionObserver(function(entries){
+      for (var e = 0; e < entries.length; e++) {
+        if (entries[e].isIntersecting) {
+          entries[e].target.classList.add('in');
+          rvObs.unobserve(entries[e].target);
+        }
+      }
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    for (var r = 0; r < rvEls.length; r++) rvObs.observe(rvEls[r]);
+  } else {
+    for (var r2 = 0; r2 < rvEls.length; r2++) rvEls[r2].classList.add('in');
+  }
+
+  /* --- Pointer tilt + glow tracking on project cards --- */
+  var fine = false;
+  try { fine = window.matchMedia('(pointer: fine)').matches; } catch(e){}
+  if (fine && !REDUCED) {
+    var tilts = document.querySelectorAll('.tilt');
+    for (var t = 0; t < tilts.length; t++) {
+      (function(card){
+        card.addEventListener('pointermove', function(e){
+          var rect = card.getBoundingClientRect();
+          var px = (e.clientX - rect.left) / rect.width;
+          var py = (e.clientY - rect.top) / rect.height;
+          card.style.transform = 'perspective(800px) rotateY(' + ((px - 0.5) * 10) + 'deg) rotateX(' + ((0.5 - py) * 8) + 'deg) translateY(-3px)';
+          card.style.setProperty('--mx', (px * 100) + '%');
+          card.style.setProperty('--my', (py * 100) + '%');
+        });
+        card.addEventListener('pointerleave', function(){
+          card.style.transform = '';
+        });
+      })(tilts[t]);
+    }
+  }
+
+  /* --- Flavours (the shop page picker) --- */
+  var flavours = [
+    { name: 'Viking Berry', colour: '#7b3f8c', ink: '#f3e8f7', label: ['VIKING','BERRY'], note: 'The berry one. Dark, punchy and the flavour most people ask about first — a proper fridge-door trophy case.' },
+    { name: 'Ultra Vice Guava', colour: '#e56b9a', ink: '#fff0f5', label: ['ULTRA VICE','GUAVA'], note: 'Guava-led and tropical. Sweet, smooth, and very Miami — the summer case of the rotation.' },
+    { name: 'Lando Norris Edition', colour: '#e9a13b', ink: '#2b1c05', label: ['LANDO','NORRIS'], sub: 'EDITION', note: 'The F1 tie-in edition. Limited-run cans with the racing crowd all over them — when they\'re gone, they\'re gone.' },
+    { name: 'Aussie Lemonade', colour: '#e5cf3a', ink: '#2b2505', label: ['AUSSIE','LEMONADE'], note: 'Sharp, fizzy lemonade from the Australian range. The import that started a lot of people\'s collections.' },
+    { name: 'Mango Loco', colour: '#e07820', ink: '#fff3e6', label: ['MANGO','LOCO'], note: 'Mango, loud and unapologetic. The colourful one — big flavour, bigger can design.' }
+  ];
+  var userLockedFlavour = false;
+
+  var grid = document.getElementById('flavour-grid');
+  var detail = document.getElementById('flavour-detail');
+  var flavourBtns = [];
+
+  function selectFlavour(idx, opts){
+    opts = opts || {};
+    if (!opts.auto) userLockedFlavour = true;
+    for (var j = 0; j < flavourBtns.length; j++) {
+      flavourBtns[j].setAttribute('aria-pressed', j === idx ? 'true' : 'false');
+    }
+    detail.innerHTML = '';
+    var strong = document.createElement('strong');
+    strong.textContent = flavours[idx].name + ' — £14.00 / case of 12 · promo to 30 Dec 2026';
+    var span = document.createElement('span');
+    span.textContent = flavours[idx].note;
+    detail.appendChild(strong); detail.appendChild(span);
+  }
+
+  function makeChip(f, idx, cls){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = cls;
+    b.setAttribute('aria-pressed', 'false');
+    var sw = document.createElement('span');
+    sw.className = 'swatch'; sw.style.background = f.colour; sw.style.color = f.colour; sw.setAttribute('aria-hidden','true');
+    b.appendChild(sw);
+    b.appendChild(document.createTextNode(f.name));
+    b.addEventListener('click', function(){ selectFlavour(idx); });
+    return b;
+  }
+  flavours.forEach(function(f, idx){
+    var b = makeChip(f, idx, 'flavour-btn');
+    grid.appendChild(b); flavourBtns.push(b);
+  });
+  selectFlavour(0);
+
+  /* --- Case calculator --- */
+  var PRICE = 14.00;
+  var SHIPPING = [0, 7.50, 12.00, 19.50];
+  function shipFor(q){ return q <= 3 ? SHIPPING[q] : 24.00; }
+  var qty = 1;
+  var qtyVal = document.getElementById('qty-val');
+  var totalEl = document.getElementById('calc-total');
+  var noteEl = document.getElementById('calc-note');
+  var badge = document.getElementById('free-badge');
+  function fmt(n){ return '£' + n.toFixed(2); }
+  function renderCalc(){
+    qtyVal.textContent = qty;
+    var ship = shipFor(qty);
+    totalEl.textContent = fmt(PRICE * qty + ship);
+    noteEl.textContent = qty + (qty === 1 ? ' case' : ' cases') + ' · £' + (PRICE * qty).toFixed(2) + ' + £' + ship.toFixed(2) + ' Royal Mail Tracked 48' + (qty === 3 ? ' (2+1 parcels)' : qty >= 4 ? ' (2+2 parcels)' : '');
+    badge.classList.add('show');
+  }
+  document.getElementById('qty-minus').addEventListener('click', function(){
+    if (qty > 1) { qty--; renderCalc(); }
+  });
+  document.getElementById('qty-plus').addEventListener('click', function(){
+    if (qty < 12) { qty++; renderCalc(); }
+  });
+  renderCalc();
+
+})();
+</script>
+
+<script src="assets/model-1.js"></script><script src="assets/model-2.js"></script><script src="assets/model-3.js"></script><script>window.__MODEL_URL__=(function(){var b=window.__M||"";var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){bytes[i]=bin.charCodeAt(i);}return URL.createObjectURL(new Blob([bytes],{type:"model/gltf-binary"}));})();</script><script>
+
+      (function () {
+        "use strict";
+
+        /* ---------- error surface ---------- */
+        function showErr(msg) {
+          if (window.console && console.warn) console.warn("Samurai hero: " + msg);
+        }
+
+        var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        /* ================= shared state ================= */
+        window.__samurai = { scene: "night", scanCount: 0, frames: 0, mode: "loading", modelLoaded: false, rotY: 0, rotX: 0, targetRotY: 0, targetRotX: 0, drawReady: false, drawing: false, drawTime: 0 };
+        var stage = document.getElementById("hero-stage");
+        var figure = document.getElementById("hero-photo-fig");
+        var scanBand = document.getElementById("hero-scanband");
+        var loaderEl = document.getElementById("hero-loader");
+        var loadFill = document.getElementById("hero-load-fill");
+        var loadPct = document.getElementById("hero-load-pct");
+
+        /* ================= 3D hero ================= */
+        var D = {
+          ok: false, renderer: null, scene: null, camera: null,
+          parallax: null, trackG: null, sway: null, hero: null,
+          eyeMats: [], scanLight: null,
+          hemi: null, key: null, rim: null,
+          mood: null, moodTarget: null,
+          targetRotY: 0, targetRotX: 0, rotY: 0, rotX: 0,
+          scanT: 1e9,
+          backdrop: null, ringMat: null, ringGlowMat: null,
+          nebulaMats: [], fogMats: [], fogPlanes: [],
+          emberPoints: null, emberMat: null, emberData: null,
+          ringMesh: null,
+          mixer: null, drawAction: null, drawing: false, drawScanFired: false
+        };
+        /* ----- procedural life state (layers UNDER the pointer tracking) -----
+           breathing: continuous, barely-there scale / lift cycle
+           weight:    slow eased stance drift, re-targeted every few seconds
+           gaze:      occasional autonomous look-away, every ~10–15 s        */
+        var proc = {
+          weight: 0, weightTarget: 0, weightNext: 5,
+          gazeActive: false, gazeStart: 0, gazeDur: 2.8, gazeYaw: 0, gazePitch: 0,
+          gazeNext: 9 + Math.random() * 5,
+          driftYaw: 0, driftPitch: 0, breath: 0,
+          /* master gain for every procedural layer: eased to 0 while the
+             katana draw plays so nothing fights the clip, back to 1 at rest */
+          level: 1
+        };
+        window.__samurai.proc = proc;
+        /* tracking limits: yaw ±35°, pitch ±10° (radians) */
+        var MAX_YAW = 35 * Math.PI / 180;
+        var MAX_PITCH = 10 * Math.PI / 180;
+
+        var MOODS = {
+          night:     { exposure: 1.06, env: 0.5,  hemiI: 0.5,  hemi: 0xbfd0e6, keyI: 2.6, key: 0xffffff, rimI: 1.5, rim: 0x7df0ff,
+                       nebula: 0x571109, nebulaO: 0.52, ring: 0xff4030, ringO: 0.55, fog: 0x8d99ad, fogO: 0.13, emberO: 0.85 },
+          afternoon: { exposure: 1.12, env: 0.8,  hemiI: 0.9,  hemi: 0xd6dde3, keyI: 2.3, key: 0xf2f4f6, rimI: 0.9, rim: 0xaeb6bf,
+                       nebula: 0x42150e, nebulaO: 0.36, ring: 0xd84a38, ringO: 0.40, fog: 0xaeb6bf, fogO: 0.17, emberO: 0.55 },
+          sunset:    { exposure: 1.08, env: 0.55, hemiI: 0.45, hemi: 0xffc9a0, keyI: 2.7, key: 0xffb37a, rimI: 1.15, rim: 0xff7a3c,
+                       nebula: 0x7e280c, nebulaO: 0.72, ring: 0xff6a30, ringO: 0.68, fog: 0xd9a37e, fogO: 0.12, emberO: 1.0 }
+        };
+        function moodFrom(name) {
+          var m = MOODS[name] || MOODS.night;
+          return {
+            exposure: m.exposure, env: m.env, hemiI: m.hemiI, keyI: m.keyI, rimI: m.rimI,
+            hemi: new THREE.Color(m.hemi), key: new THREE.Color(m.key), rim: new THREE.Color(m.rim),
+            nebulaO: m.nebulaO, ringO: m.ringO, fogO: m.fogO, emberO: m.emberO,
+            nebula: new THREE.Color(m.nebula), ring: new THREE.Color(m.ring), fog: new THREE.Color(m.fog)
+          };
+        }
+
+        function radialTexture(inner, outer) {
+          var c = document.createElement("canvas");
+          c.width = c.height = 256;
+          var g = c.getContext("2d");
+          var grad = g.createRadialGradient(128, 128, 8, 128, 128, 128);
+          grad.addColorStop(0, inner);
+          grad.addColorStop(1, outer);
+          g.fillStyle = grad;
+          g.fillRect(0, 0, 256, 256);
+          var tex = new THREE.CanvasTexture(c);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          return tex;
+        }
+
+        /* the portal ring, drawn once: a plain continuous ring of light
+           with a soft halo — a bright core line, a warm mid falloff and
+           a wide faint bleed. Nothing segmented, nothing mechanical. */
+        function ringTexture() {
+          var c = document.createElement("canvas");
+          c.width = c.height = 1024;
+          var g = c.getContext("2d");
+          g.clearRect(0, 0, 1024, 1024);
+          var cx = 512, cy = 512;
+          function ringPass(width, style, blur) {
+            g.beginPath();
+            g.strokeStyle = style;
+            g.lineWidth = width;
+            g.shadowColor = "rgba(255,64,40,0.85)";
+            g.shadowBlur = blur;
+            g.arc(cx, cy, 428, 0, Math.PI * 2);
+            g.stroke();
+            g.shadowBlur = 0;
+          }
+          ringPass(30, "rgba(255,60,36,0.10)", 26);
+          ringPass(9, "rgba(255,70,45,0.32)", 14);
+          ringPass(3.2, "rgba(255,130,100,0.75)", 8);
+          ringPass(1.4, "rgba(255,240,230,0.95)", 3);
+          var tex = new THREE.CanvasTexture(c);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          tex.anisotropy = 4;
+          return tex;
+        }
+
+        /* wide, low, soft-edged fog bank sprite */
+        function fogTexture() {
+          var c = document.createElement("canvas");
+          c.width = 256; c.height = 128;
+          var g = c.getContext("2d");
+          var grad = g.createRadialGradient(128, 64, 6, 128, 64, 120);
+          grad.addColorStop(0, "rgba(255,255,255,0.85)");
+          grad.addColorStop(0.45, "rgba(255,255,255,0.38)");
+          grad.addColorStop(1, "rgba(255,255,255,0)");
+          g.save();
+          g.translate(128, 64); g.scale(1, 0.5); g.translate(-128, -64);
+          g.fillStyle = grad;
+          g.fillRect(0, -64, 256, 256);
+          g.restore();
+          var tex = new THREE.CanvasTexture(c);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          return tex;
+        }
+
+        /* tiny soft ember dot */
+        function emberTexture() {
+          var c = document.createElement("canvas");
+          c.width = c.height = 64;
+          var g = c.getContext("2d");
+          var grad = g.createRadialGradient(32, 32, 1, 32, 32, 30);
+          grad.addColorStop(0, "rgba(255,255,255,1)");
+          grad.addColorStop(0.3, "rgba(255,255,255,0.55)");
+          grad.addColorStop(1, "rgba(255,255,255,0)");
+          g.fillStyle = grad;
+          g.fillRect(0, 0, 64, 64);
+          return new THREE.CanvasTexture(c);
+        }
+
+        /* ================= backdrop: ring + nebula + embers + fog ===
+           Lives in the scene (not in the tracking chain) so the backdrop
+           stays centred in the world while the figure turns inside it.
+           Its origin is the podium base; layoutHero() keeps it under
+           the hero. */
+        function buildBackdrop(scene) {
+          var group = new THREE.Group();
+
+          /* deep red nebula wash — layered radial glows, kept very dark:
+             low centre alpha with a fast falloff, so it tints the void
+             rather than filling it */
+          var nebC = document.createElement("canvas");
+          nebC.width = nebC.height = 256;
+          var ng = nebC.getContext("2d");
+          var ngrad = ng.createRadialGradient(128, 128, 6, 128, 128, 128);
+          ngrad.addColorStop(0, "rgba(255,255,255,0.55)");
+          ngrad.addColorStop(0.38, "rgba(255,255,255,0.22)");
+          ngrad.addColorStop(0.7, "rgba(255,255,255,0.06)");
+          ngrad.addColorStop(1, "rgba(255,255,255,0)");
+          ng.fillStyle = ngrad;
+          ng.fillRect(0, 0, 256, 256);
+          var nebTex = new THREE.CanvasTexture(nebC);
+          nebTex.colorSpace = THREE.SRGBColorSpace;
+          var nebSpecs = [
+            { size: 5.8, x: 0,     y: 1.25, z: -2.3, o: 0.17 },
+            { size: 3.6, x: -0.95, y: 1.80, z: -2.1, o: 0.11 },
+            { size: 3.0, x: 1.05,  y: 0.55, z: -2.0, o: 0.09 }
+          ];
+          nebSpecs.forEach(function (spec) {
+            var mat = new THREE.MeshBasicMaterial({
+              map: nebTex, transparent: true, opacity: spec.o,
+              depthWrite: false, blending: THREE.AdditiveBlending
+            });
+            mat.userData.baseOpacity = spec.o;
+            var plane = new THREE.Mesh(new THREE.PlaneGeometry(spec.size, spec.size), mat);
+            plane.position.set(spec.x, spec.y, spec.z);
+            group.add(plane);
+            D.nebulaMats.push(mat);
+          });
+
+          /* halo bleed behind the ring */
+          var ringGlowMat = new THREE.MeshBasicMaterial({
+            map: radialTexture("rgba(255,255,255,0.55)", "rgba(255,255,255,0)"),
+            transparent: true, opacity: 0.12, depthWrite: false, blending: THREE.AdditiveBlending
+          });
+          var ringGlow = new THREE.Mesh(new THREE.PlaneGeometry(3.9, 3.9), ringGlowMat);
+          ringGlow.position.set(0, 1.18, -1.05);
+          group.add(ringGlow);
+          D.ringGlowMat = ringGlowMat;
+
+          /* the portal ring itself */
+          var ringMat = new THREE.MeshBasicMaterial({
+            map: ringTexture(), transparent: true, opacity: 0.55,
+            depthWrite: false, blending: THREE.AdditiveBlending
+          });
+          var ring = new THREE.Mesh(new THREE.PlaneGeometry(3.05, 3.05), ringMat);
+          ring.position.set(0, 1.18, -0.95);
+          group.add(ring);
+          D.ringMat = ringMat;
+          D.ringMesh = ring;
+
+          /* low fog banks hugging the podium base, drifting sideways */
+          var fogTex = fogTexture();
+          var fogSpecs = [
+            { w: 3.4, h: 0.85, x: -0.35, y: 0.16, z: 0.28, o: 1.0,  sp: 0.055, ph: 0.0, amp: 0.20 },
+            { w: 2.7, h: 0.65, x: 0.45,  y: 0.10, z: 0.48, o: 0.75, sp: 0.042, ph: 2.1, amp: 0.26 },
+            { w: 3.9, h: 0.95, x: 0.1,   y: 0.22, z: -0.30, o: 0.55, sp: 0.036, ph: 4.2, amp: 0.16 }
+          ];
+          fogSpecs.forEach(function (spec) {
+            var mat = new THREE.MeshBasicMaterial({
+              map: fogTex, transparent: true, opacity: 0.13 * spec.o, depthWrite: false
+            });
+            mat.userData.relOpacity = spec.o;
+            var plane = new THREE.Mesh(new THREE.PlaneGeometry(spec.w, spec.h), mat);
+            plane.position.set(spec.x, spec.y, spec.z);
+            plane.userData.baseX = spec.x;
+            plane.userData.sp = spec.sp;
+            plane.userData.ph = spec.ph;
+            plane.userData.amp = spec.amp;
+            group.add(plane);
+            D.fogMats.push(mat);
+            D.fogPlanes.push(plane);
+          });
+
+          /* drifting embers — a few hundred points, slow rise, warm colours */
+          var EMBER_N = 220;
+          var pos = new Float32Array(EMBER_N * 3);
+          var col = new Float32Array(EMBER_N * 3);
+          var data = [];
+          var cAmber = new THREE.Color(0xffb36b), cRed = new THREE.Color(0xff4a26), cMix = new THREE.Color();
+          for (var i = 0; i < EMBER_N; i++) {
+            var ang = Math.random() * Math.PI * 2;
+            var rad = 0.25 + Math.pow(Math.random(), 0.6) * 1.55;
+            data.push({
+              x: Math.cos(ang) * rad, z: Math.sin(ang) * rad * 0.8,
+              y: Math.random() * 2.5,
+              v: 0.07 + Math.random() * 0.17,
+              ph: Math.random() * Math.PI * 2,
+              sway: 0.02 + Math.random() * 0.05
+            });
+            cMix.copy(cRed).lerp(cAmber, Math.random());
+            col[i * 3] = cMix.r; col[i * 3 + 1] = cMix.g; col[i * 3 + 2] = cMix.b;
+          }
+          var geo = new THREE.BufferGeometry();
+          geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+          geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
+          var emberMat = new THREE.PointsMaterial({
+            size: 0.045, map: emberTexture(), vertexColors: true, transparent: true,
+            opacity: 0.85, depthWrite: false, blending: THREE.AdditiveBlending,
+            sizeAttenuation: true
+          });
+          var points = new THREE.Points(geo, emberMat);
+          points.frustumCulled = false;
+          group.add(points);
+          D.emberPoints = points; D.emberMat = emberMat; D.emberData = data;
+
+          scene.add(group);
+          D.backdrop = group;
+          return group;
+        }
+
+        function layoutHero() {
+          if (!D.ok) return;
+          var w = stage.clientWidth, h = stage.clientHeight;
+          if (!w || !h) return;
+          var aspect = w / h;
+          D.camera.aspect = aspect;
+          var fovRad = (D.camera.fov * Math.PI) / 180;
+          var distV = 1.32 / Math.tan(fovRad / 2);
+          var distH = 0.95 / (Math.tan(fovRad / 2) * aspect);
+          var dist = Math.max(distV, distH);
+          D.camera.position.set(0, 0.06, dist);
+          D.camera.lookAt(0, 0.02, 0);
+          if (w <= 700) {
+            D.hero.position.set(0, -0.55, 0);
+          } else {
+            D.hero.position.set(dist * 0.21, -1.0, 0);
+          }
+          if (D.backdrop) {
+            D.backdrop.position.set(D.hero.position.x, D.hero.position.y, 0);
+          }
+          if (D.key) {
+            D.key.target.position.set(D.hero.position.x, 0, 0);
+            D.key.target.updateMatrixWorld();
+          }
+          D.camera.updateProjectionMatrix();
+          D.renderer.setSize(w, h);
+        }
+
+        function initGL() {
+          if (typeof THREE === "undefined" || typeof MeshoptDecoder === "undefined") return false;
+          var renderer;
+          try {
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+          } catch (e) { return false; }
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          /* software renderers (CI/audit) get a lighter pipeline: 1x pixels, no shadow pass */
+          var dbgExt = renderer.getContext().getExtension("WEBGL_debug_renderer_info");
+          var glName = dbgExt ? String(renderer.getContext().getParameter(dbgExt.UNMASKED_RENDERER_WEBGL)) : "";
+          if (/swiftshader|llvmpipe|software/i.test(glName)) {
+            renderer.setPixelRatio(1);
+            renderer.shadowMap.enabled = false;
+          }
+          renderer.setSize(stage.clientWidth || window.innerWidth, stage.clientHeight || window.innerHeight);
+          renderer.setClearColor(0x000000, 0);
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.06;
+          renderer.shadowMap.enabled = true;
+          renderer.shadowMap.type = THREE.PCFShadowMap;
+          document.getElementById("hero-gl").appendChild(renderer.domElement);
+
+          var scene = new THREE.Scene();
+          var camera = new THREE.PerspectiveCamera(34, (stage.clientWidth || window.innerWidth) / (stage.clientHeight || window.innerHeight), 0.1, 40);
+
+          var pmrem = new THREE.PMREMGenerator(renderer);
+          scene.environment = pmrem.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
+          scene.environmentIntensity = 0.5;
+
+          var hemi = new THREE.HemisphereLight(0xbfd0e6, 0x0a0a0c, 0.5);
+          scene.add(hemi);
+          var key = new THREE.DirectionalLight(0xffffff, 2.6);
+          key.position.set(2.2, 3.4, 2.8);
+          key.castShadow = true;
+          key.shadow.mapSize.set(1024, 1024);
+          key.shadow.camera.left = -1.9; key.shadow.camera.right = 1.9;
+          key.shadow.camera.top = 2.2; key.shadow.camera.bottom = -1.4;
+          key.shadow.camera.near = 0.5; key.shadow.camera.far = 12;
+          key.shadow.bias = -0.0006;
+          scene.add(key);
+          scene.add(key.target);
+          var rim = new THREE.DirectionalLight(0x7df0ff, 1.5);
+          rim.position.set(-2.6, 1.7, -2.4);
+          scene.add(rim);
+
+          /* nested groups: parallax > track (pointer tracking) > sway (idle) > hero */
+          var hero = new THREE.Group();
+          var sway = new THREE.Group();
+          var trackG = new THREE.Group();
+          var parallax = new THREE.Group();
+          sway.add(hero);
+          trackG.add(sway);
+          parallax.add(trackG);
+          scene.add(parallax);
+
+          /* podium: reflective disc + radial glow + soft contact shadow */
+          var podium = new THREE.Group();
+          var disc = new THREE.Mesh(
+            new THREE.CircleGeometry(1.04, 56),
+            new THREE.MeshStandardMaterial({ color: 0x161a22, metalness: 0.95, roughness: 0.34, envMapIntensity: 1.15 })
+          );
+          disc.rotation.x = -Math.PI / 2;
+          disc.receiveShadow = true;
+          podium.add(disc);
+          var blob = new THREE.Mesh(
+            new THREE.PlaneGeometry(1.7, 1.7),
+            new THREE.MeshBasicMaterial({ map: radialTexture("rgba(0,0,0,0.62)", "rgba(0,0,0,0)"), transparent: true, depthWrite: false })
+          );
+          blob.rotation.x = -Math.PI / 2;
+          blob.position.y = 0.004;
+          podium.add(blob);
+          var glow = new THREE.Mesh(
+            new THREE.PlaneGeometry(3.3, 3.3),
+            new THREE.MeshBasicMaterial({ map: radialTexture("rgba(150,190,255,0.30)", "rgba(150,190,255,0)"), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })
+          );
+          glow.rotation.x = -Math.PI / 2;
+          glow.position.y = 0.008;
+          podium.add(glow);
+          podium.position.y = 0;
+          hero.add(podium);
+
+          var scanLight = new THREE.PointLight(0xff2d20, 0, 5, 1.6);
+          scanLight.position.set(0, 0.74, 0.55);
+          hero.add(scanLight);
+
+          buildBackdrop(scene);
+
+          D.renderer = renderer; D.scene = scene; D.camera = camera;
+          D.parallax = parallax; D.trackG = trackG; D.sway = sway; D.hero = hero;
+          D.hemi = hemi; D.key = key; D.rim = rim; D.scanLight = scanLight;
+          D.mood = moodFrom("night");
+          D.moodTarget = moodFrom("night");
+          D.ok = true;
+          layoutHero();
+          return true;
+        }
+
+        function onModelLoaded(gltf) {
+          var model = gltf.scene;
+          var box = new THREE.Box3().setFromObject(model);
+          var center = box.getCenter(new THREE.Vector3());
+          var size = box.getSize(new THREE.Vector3());
+          var s = 2.0 / size.y;
+          model.scale.setScalar(s);
+          model.position.set(-center.x * s, -box.min.y * s + 0.002, -center.z * s);
+          var maxAniso = Math.min(8, D.renderer.capabilities.getMaxAnisotropy());
+          model.traverse(function (obj) {
+            if (obj.isMesh) {
+              obj.castShadow = true;
+              obj.receiveShadow = false;
+              var mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+              mats.forEach(function (m) {
+                if (!m) return;
+                if (m.map) m.map.anisotropy = maxAniso;
+                if (m.isMeshStandardMaterial) m.envMapIntensity = 0.65;
+                if (m.name === "EyeGlow") {
+                  /* the shipped emissive (strength 4 through ACES) blows out
+                     to salmon; a deeper red kept out of tone mapping reads
+                     as the glowing red slits of the source photos */
+                  m.emissive.setRGB(1, 0.02, 0.012);
+                  m.emissiveIntensity = 1.5;
+                  m.toneMapped = false;
+                  m.userData.baseEmissive = m.emissiveIntensity;
+                  if (D.eyeMats.indexOf(m) === -1) D.eyeMats.push(m);
+                }
+              });
+            }
+          });
+          /* rigged model: one embedded clip, "KatanaDraw" (rest → raise →
+             hold → lower → rest). Wire the mixer now and settle him into
+             frame 0, the same point-down resting pose as the static model. */
+          if (gltf.animations && gltf.animations.length) {
+            var clip = null;
+            for (var ai = 0; ai < gltf.animations.length; ai++) {
+              if (gltf.animations[ai].name === "KatanaDraw") { clip = gltf.animations[ai]; break; }
+            }
+            if (!clip) clip = gltf.animations[0];
+            D.mixer = new THREE.AnimationMixer(model);
+            D.drawAction = D.mixer.clipAction(clip);
+            D.drawAction.setLoop(THREE.LoopOnce, 1);
+            D.drawAction.clampWhenFinished = true;
+            D.drawAction.play();
+            D.mixer.update(0);
+            D.drawAction.paused = true;
+            D.mixer.addEventListener("finished", function (e) {
+              if (e.action !== D.drawAction) return;
+              D.drawing = false;
+              /* the clip's final frame is the rest pose — hold it there */
+              D.drawAction.paused = true;
+            });
+            window.__samurai.drawReady = true;
+          }
+          D.hero.add(model);
+          window.__samurai.mode = "3d";
+          window.__samurai.modelLoaded = true;
+          loaderEl.classList.add("done");
+        }
+
+        function activatePhotoFallback() {
+          if (window.__samurai.mode === "photo") return;
+          window.__samurai.mode = "photo";
+          loaderEl.classList.add("done");
+          var gl = document.getElementById("hero-gl");
+          if (gl) gl.style.display = "none";
+          document.getElementById("hero-photo").hidden = false;
+          if (D.renderer) { try { D.renderer.dispose(); } catch (e) {} }
+          D.ok = false;
+        }
+
+        function loadModel() {
+          if (!initGL()) { activatePhotoFallback(); return; }
+          var loader = new THREE.GLTFLoader();
+          /* the GLB is meshopt-compressed: GLTFLoader refuses it without a decoder */
+          loader.setMeshoptDecoder(MeshoptDecoder);
+          loader.load(
+            window.__MODEL_URL__,
+            onModelLoaded,
+            function (e) {
+              if (e && e.total > 0) {
+                var pct = Math.min(100, Math.round((e.loaded / e.total) * 100));
+                loadFill.style.width = pct + "%";
+                loadPct.textContent = pct + "%";
+              }
+            },
+            function () { activatePhotoFallback(); }
+          );
+        }
+        /* start the 3D load just after first paint, so page load is never
+           blocked by renderer setup or shader compilation */
+        if (document.readyState !== "loading") setTimeout(loadModel, 0);
+        else document.addEventListener("DOMContentLoaded", function () { setTimeout(loadModel, 0); });
+
+        /* ----- tap: in 3D he performs the katana draw; the scanline wash
+           + eye pulse fire as the raise begins (RAISE_AT seconds into the
+           clip, triggered from the render loop so the timing tracks the
+           animation, not the tap). In the photo fallback the tap is the
+           scan itself, exactly as before. ----- */
+        var scanning = false;
+        var RAISE_AT = 1.1; /* measured from the clip: arms start to lift ~1.1 s in */
+        function startDraw() {
+          D.drawing = true;
+          D.drawScanFired = false;
+          D.drawAction.reset();
+          D.drawAction.play();
+        }
+        function fireScan() {
+          if (window.__samurai.mode !== "photo" && D.ok && D.drawAction) {
+            if (D.drawing) return; /* a tap mid-draw does nothing — calmer */
+            startDraw();
+            return;
+          }
+          fireScanVisuals();
+        }
+        function fireScanVisuals() {
+          if (scanning) return;
+          scanning = true;
+          if (!reducedMotion && scanBand.animate) {
+            scanBand.animate(
+              [{ top: "-22%", opacity: 0 }, { top: "4%", opacity: 1, offset: 0.18 }, { top: "104%", opacity: 0.9 }, { top: "112%", opacity: 0 }],
+              { duration: 1300, easing: "cubic-bezier(.3,.6,.4,1)" }
+            );
+          }
+          if (window.__samurai.mode === "photo") {
+            figure.classList.remove("scanning");
+            void figure.offsetWidth;
+            figure.classList.add("scanning");
+            setTimeout(function () { figure.classList.remove("scanning"); }, 1550);
+          } else if (D.ok) {
+            D.scanT = 0;
+          }
+          window.__samurai.scanCount++;
+          setTimeout(function () { scanning = false; }, 1550);
+        }
+
+        /* ----- pointer: tracking (follow cursor / touch) + tap-to-scan ----- */
+        var targetNX = 0, targetNY = 0, curNX = 0, curNY = 0;
+        var downX = 0, downY = 0, downT = 0, downOnStage = false;
+        var activePointerType = "";
+        function setPointer(cx, cy) {
+          var r = stage.getBoundingClientRect();
+          if (!r.width || !r.height) return;
+          targetNX = ((cx - r.left) / r.width) * 2 - 1;
+          targetNY = ((cy - r.top) / r.height) * 2 - 1;
+          if (targetNX > 1) targetNX = 1; if (targetNX < -1) targetNX = -1;
+          if (targetNY > 1) targetNY = 1; if (targetNY < -1) targetNY = -1;
+        }
+        function resetPointer() {
+          targetNX = 0; targetNY = 0;
+        }
+        window.addEventListener("pointermove", function (e) {
+          /* Touch only tracks while the finger is down; mouse/pen track on hover. */
+          if (e.pointerType === "touch" && !downOnStage) return;
+          var r = stage.getBoundingClientRect();
+          if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+          setPointer(e.clientX, e.clientY);
+        }, { passive: true });
+        /* When the cursor leaves the window or the page loses focus, ease back to centre. */
+        document.addEventListener("mouseleave", function () { resetPointer(); });
+        window.addEventListener("blur", function () { resetPointer(); });
+
+        function pointerDown(x, y, pointerType) {
+          downX = x; downY = y; downT = performance.now(); downOnStage = true;
+          activePointerType = pointerType || "";
+          setPointer(x, y);
+        }
+        function pointerUp(x, y, pointerType) {
+          if (!downOnStage) return;
+          var wasTouch = (pointerType === "touch" || activePointerType === "touch");
+          downOnStage = false;
+          activePointerType = "";
+          var moved = Math.hypot(x - downX, y - downY);
+          if (moved < 9 && performance.now() - downT < 400) { fireScan(); }
+          /* Touch: finger lifted — ease gently back toward centre-front. */
+          if (wasTouch) resetPointer();
+        }
+        stage.addEventListener("pointerdown", function (e) { pointerDown(e.clientX, e.clientY, e.pointerType); });
+        stage.addEventListener("pointerup", function (e) { pointerUp(e.clientX, e.clientY, e.pointerType); });
+        window.addEventListener("pointerup", function (e) { pointerUp(e.clientX, e.clientY, e.pointerType); });
+        stage.addEventListener("pointercancel", function () {
+          downOnStage = false; activePointerType = "";
+          resetPointer();
+        });
+        /* taps that land on the copy block (pointer-events:none there) still
+           reach the stage; taps on UI controls are on buttons/links and
+           never reach this handler because they are separate elements
+           above the stage — guard anyway: */
+        document.getElementById("hero-ui").addEventListener("pointerdown", function (e) {
+          if (e.target.closest("a,button")) return;
+          pointerDown(e.clientX, e.clientY, e.pointerType);
+        });
+        document.getElementById("hero-ui").addEventListener("pointerup", function (e) {
+          if (e.target.closest("a,button")) return;
+          pointerUp(e.clientX, e.clientY, e.pointerType);
+        });
+
+        window.addEventListener("resize", layoutHero);
+
+        /* ---------- main loop (pauses when hidden) ---------- */
+        var running = true;
+        document.addEventListener("visibilitychange", function () { running = !document.hidden; });
+        var heroInView = true;
+        if ("IntersectionObserver" in window) {
+          new IntersectionObserver(function (entries) { heroInView = entries[0].isIntersecting; }, { rootMargin: "80px" }).observe(stage);
+        }
+        function homeActive() {
+          var p = document.getElementById("page-home");
+          return !p || p.classList.contains("active");
+        }
+        var lastT = performance.now();
+        var perfT = 0;
+        function animate(now) {
+          requestAnimationFrame(animate);
+          var dt = Math.min((now - lastT) / 1000, 0.05);
+          lastT = now;
+          if (!running || !heroInView || !homeActive()) return;
+          var t = now / 1000;
+          perfT = t;
+
+          /* eased cursor parallax */
+          var ease = 1 - Math.exp(-dt * (reducedMotion ? 3 : 5));
+          curNX += (targetNX - curNX) * ease;
+          curNY += (targetNY - curNY) * ease;
+
+          if (D.ok && window.__samurai.mode !== "photo") {
+            /* tracking: turn the whole fused figure toward the pointer.
+               targetNX -1 (left) .. +1 (right)  -> yaw   -35° .. +35°
+               targetNY -1 (top)  .. +1 (bottom) -> pitch -10° .. +10°
+               (positive yaw turns his front toward screen-right,
+                positive pitch tilts him to look down — matching the pointer) */
+            /* procedural gaze drift: every ~10–15 s he looks away on his
+               own for a couple of seconds (smooth sine envelope, never
+               twitchy), then the pointer owns the gaze again. The drift
+               is ADDED to the pointer target — tracking stays in charge. */
+            if (!reducedMotion) {
+              if (!proc.gazeActive && t >= proc.gazeNext) {
+                proc.gazeActive = true;
+                proc.gazeStart = t;
+                proc.gazeDur = 2.4 + Math.random() * 1.2;
+                proc.gazeYaw = (Math.random() < 0.5 ? -1 : 1) * (0.17 + Math.random() * 0.15);
+                proc.gazePitch = (Math.random() - 0.5) * 0.09;
+              }
+              if (proc.gazeActive) {
+                var gp = (t - proc.gazeStart) / proc.gazeDur;
+                if (gp >= 1) {
+                  proc.gazeActive = false;
+                  proc.gazeNext = t + 10 + Math.random() * 5;
+                  proc.driftYaw = 0; proc.driftPitch = 0;
+                } else {
+                  var env = Math.sin(gp * Math.PI);
+                  proc.driftYaw = proc.gazeYaw * env;
+                  proc.driftPitch = proc.gazePitch * env;
+                }
+              }
+            } else { proc.driftYaw = 0; proc.driftPitch = 0; }
+
+            /* procedural life eases off while the draw plays, so the
+               breathing / weight / gaze layers never fight the clip;
+               pointer tracking itself is untouched and keeps working */
+            var lifeTarget = D.drawing ? 0 : 1;
+            proc.level += (lifeTarget - proc.level) * (1 - Math.exp(-dt * 3.2));
+            if (proc.level < 0.001) proc.level = 0;
+            if (proc.level > 0.999) proc.level = 1;
+
+            D.targetRotY = targetNX * MAX_YAW + proc.driftYaw * proc.level;
+            D.targetRotX = targetNY * MAX_PITCH + proc.driftPitch * proc.level;
+            if (D.targetRotY > 0.95) D.targetRotY = 0.95;
+            if (D.targetRotY < -0.95) D.targetRotY = -0.95;
+            if (D.targetRotX > 0.30) D.targetRotX = 0.30;
+            if (D.targetRotX < -0.30) D.targetRotX = -0.30;
+            var re = 1 - Math.exp(-dt * (reducedMotion ? 10 : 6.5));
+            D.rotY += (D.targetRotY - D.rotY) * re;
+            D.rotX += (D.targetRotX - D.rotX) * re;
+            D.trackG.rotation.y = D.rotY;
+            D.trackG.rotation.x = D.rotX;
+            window.__samurai.rotY = D.rotY;
+            window.__samurai.rotX = D.rotX;
+            window.__samurai.targetRotY = D.targetRotY;
+            window.__samurai.targetRotX = D.targetRotX;
+
+            /* tracking is the motion now — no extra parallax tilt on the 3D figure */
+            D.parallax.rotation.y = 0;
+            D.parallax.rotation.x = 0;
+
+            /* idle sway + procedural life, layered under the tracking.
+               Breathing: ~4.6 s cycle, a whisper of scale (a touch more
+               vertically than across) plus a tiny lift.
+               Weight shift: a new stance target every 5–8 s, eased
+               slowly — a slight lean and foot-to-foot drift. */
+            if (reducedMotion) {
+              D.sway.rotation.y = 0; D.sway.rotation.z = 0;
+              D.sway.position.y = 0; D.sway.position.x = 0;
+              D.sway.scale.set(1, 1, 1);
+              proc.breath = 0; proc.weight = 0;
+            } else {
+              if (t >= proc.weightNext) {
+                proc.weightTarget = (Math.random() * 1.6 - 0.8);
+                if (Math.abs(proc.weightTarget - proc.weight) < 0.35) {
+                  proc.weightTarget = proc.weight > 0 ? -Math.abs(proc.weightTarget) - 0.3 : Math.abs(proc.weightTarget) + 0.3;
+                }
+                proc.weightNext = t + 5 + Math.random() * 3;
+              }
+              proc.weight += (proc.weightTarget - proc.weight) * (1 - Math.exp(-dt * 0.55));
+              proc.breath = Math.sin(t * (Math.PI * 2 / 4.6)) + Math.sin(t * (Math.PI * 2 / 4.6) + 1.3) * 0.18;
+
+              var L = proc.level;
+              D.sway.rotation.y = (Math.sin(t * 0.42) * 0.035 + proc.weight * 0.010) * L;
+              D.sway.rotation.z = (Math.sin(t * 0.31) * 0.006 + proc.weight * 0.009) * L;
+              D.sway.position.y = (Math.sin(t * 0.85) * 0.010 + proc.breath * 0.0035) * L;
+              D.sway.position.x = proc.weight * 0.020 * L;
+              var bSide = 1 + proc.breath * 0.0028 * L;
+              var bUp = 1 + proc.breath * 0.0060 * L;
+              D.sway.scale.set(bSide, bUp, bSide);
+            }
+
+            /* scan eye pulse */
+            if (D.scanT < 1.2) {
+              D.scanT += dt;
+              var f = Math.sin(Math.min(D.scanT / 1.1, 1) * Math.PI);
+              for (var ei = 0; ei < D.eyeMats.length; ei++) {
+                var m = D.eyeMats[ei];
+                m.emissiveIntensity = m.userData.baseEmissive * (1 + 3.2 * f);
+              }
+              if (D.scanLight) D.scanLight.intensity = 16 * f;
+            } else if (D.scanLight && D.scanLight.intensity !== 0) {
+              D.scanLight.intensity = 0;
+              for (var ej = 0; ej < D.eyeMats.length; ej++) {
+                D.eyeMats[ej].emissiveIntensity = D.eyeMats[ej].userData.baseEmissive;
+              }
+            }
+
+            /* scene mood easing */
+            var mf = 1 - Math.exp(-dt * 3);
+            var md = D.mood, mt = D.moodTarget;
+            md.exposure += (mt.exposure - md.exposure) * mf;
+            md.env += (mt.env - md.env) * mf;
+            md.hemiI += (mt.hemiI - md.hemiI) * mf;
+            md.keyI += (mt.keyI - md.keyI) * mf;
+            md.rimI += (mt.rimI - md.rimI) * mf;
+            md.hemi.lerp(mt.hemi, mf); md.key.lerp(mt.key, mf); md.rim.lerp(mt.rim, mf);
+            D.renderer.toneMappingExposure = md.exposure;
+            D.scene.environmentIntensity = md.env;
+            D.hemi.intensity = md.hemiI; D.hemi.color.copy(md.hemi);
+            D.key.intensity = md.keyI; D.key.color.copy(md.key);
+            D.rim.intensity = md.rimI; D.rim.color.copy(md.rim);
+
+            /* backdrop follows the same mood: nebula / ring / fog / embers
+               tint and breathe with the scene (sunset warms, snow dims) */
+            md.nebulaO += (mt.nebulaO - md.nebulaO) * mf;
+            md.ringO += (mt.ringO - md.ringO) * mf;
+            md.fogO += (mt.fogO - md.fogO) * mf;
+            md.emberO += (mt.emberO - md.emberO) * mf;
+            md.nebula.lerp(mt.nebula, mf); md.ring.lerp(mt.ring, mf); md.fog.lerp(mt.fog, mf);
+            var bi;
+            for (bi = 0; bi < D.nebulaMats.length; bi++) {
+              D.nebulaMats[bi].color.copy(md.nebula);
+              D.nebulaMats[bi].opacity = D.nebulaMats[bi].userData.baseOpacity * (md.nebulaO / 0.52);
+            }
+            if (D.ringMat) { D.ringMat.color.copy(md.ring); D.ringMat.opacity = md.ringO; }
+            if (D.ringGlowMat) { D.ringGlowMat.color.copy(md.nebula); D.ringGlowMat.opacity = 0.12 * (md.nebulaO / 0.52); }
+            for (bi = 0; bi < D.fogMats.length; bi++) {
+              D.fogMats[bi].color.copy(md.fog);
+              D.fogMats[bi].opacity = md.fogO * D.fogMats[bi].userData.relOpacity;
+            }
+            if (D.emberMat) D.emberMat.opacity = md.emberO;
+
+            /* fog drift + ember rise (frozen under reduced motion) */
+            if (!reducedMotion) {
+              for (bi = 0; bi < D.fogPlanes.length; bi++) {
+                var fp = D.fogPlanes[bi];
+                fp.position.x = fp.userData.baseX + Math.sin(t * fp.userData.sp * Math.PI * 2 + fp.userData.ph) * fp.userData.amp;
+              }
+              if (D.emberPoints && D.emberData) {
+                var epos = D.emberPoints.geometry.attributes.position;
+                var earr = epos.array;
+                for (bi = 0; bi < D.emberData.length; bi++) {
+                  var ed = D.emberData[bi];
+                  ed.y += ed.v * dt;
+                  if (ed.y > 2.55) ed.y = 0.02;
+                  earr[bi * 3] = ed.x + Math.sin(t * 0.6 + ed.ph) * ed.sway;
+                  earr[bi * 3 + 1] = ed.y;
+                  earr[bi * 3 + 2] = ed.z + Math.cos(t * 0.45 + ed.ph) * ed.sway * 0.6;
+                }
+                epos.needsUpdate = true;
+              }
+            }
+
+            /* katana draw: advance the clip (the armature animates inside
+               the tracking group, so he can turn while he draws); when
+               the raise begins, fire the scan wash + eye pulse so the
+               tap still lands as the scan moment */
+            if (D.mixer) {
+              D.mixer.update(dt);
+              window.__samurai.drawing = D.drawing;
+              window.__samurai.drawTime = D.drawAction ? D.drawAction.time : 0;
+              if (D.drawing && !D.drawScanFired && D.drawAction && D.drawAction.time >= RAISE_AT) {
+                D.drawScanFired = true;
+                fireScanVisuals();
+              }
+            }
+
+            D.renderer.render(D.scene, D.camera);
+          } else if (window.__samurai.mode === "photo") {
+            /* photo fallback keeps the original parallax + breathing */
+            var breathe = reducedMotion ? 0 : Math.sin(t * 0.55) * 0.008;
+            var scale = 1 + breathe;
+            var rx = reducedMotion ? 0 : (-curNY * 3.2).toFixed(3);
+            var ry = reducedMotion ? 0 : (curNX * 4.2).toFixed(3);
+            var tx = reducedMotion ? 0 : (curNX * 10).toFixed(2);
+            var ty = reducedMotion ? 0 : (curNY * 7 + Math.sin(t * 1.05) * 1.2).toFixed(2);
+            figure.style.transform = "perspective(1100px) rotateX(" + rx + "deg) rotateY(" + ry + "deg) translate(" + tx + "px," + ty + "px) scale(" + scale.toFixed(4) + ")";
+          }
+
+          window.__samurai.frames++;
+        }
+        requestAnimationFrame(animate);
+      })();
+    
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var routes = {
+    "": "home", "#/": "home", "#/home": "home", "#projects": "home",
+    "#/fridge-cigs": "fridge-cigs", "#shop": "fridge-cigs",
+    "#/ai": "ai", "#/ai-automation": "ai", "#automation": "ai",
+    "#/domains": "domains", "#domains": "domains",
+    "#/evolution": "evolution"
+  };
+  var titles = {
+    "home": "Ferley Surten — ferleysurten.nft",
+    "fridge-cigs": "Fridge Cigs UK — Ferley Surten",
+    "ai": "AI Automation — Ferley Surten",
+    "domains": "Domains — Ferley Surten",
+    "evolution": "Evolution — Ferley Surten"
+  };
+  function current(){
+    return routes[window.location.hash] || "home";
+  }
+  function show(name, pushScroll){
+    var pages = document.querySelectorAll(".page");
+    for (var i = 0; i < pages.length; i++) {
+      var on = pages[i].getAttribute("data-page") === name;
+      pages[i].classList.toggle("active", on);
+      if (on) { pages[i].removeAttribute("hidden"); } else { pages[i].setAttribute("hidden", ""); }
+    }
+    var links = document.querySelectorAll(".nav-link");
+    for (var j = 0; j < links.length; j++) {
+      if (links[j].getAttribute("data-route") === name) links[j].setAttribute("aria-current", "page");
+      else links[j].removeAttribute("aria-current");
+    }
+    document.title = titles[name] || titles.home;
+    if (pushScroll) window.scrollTo(0, 0);
+    /* reveal anything already in view on the newly shown page, and let the 3D stage re-measure */
+    setTimeout(function(){
+      window.dispatchEvent(new Event("resize"));
+      var els = document.querySelectorAll('.page.active .rv');
+      for (var k = 0; k < els.length; k++) {
+        var r = els[k].getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) els[k].classList.add("in");
+      }
+      /* Sub-pages are short: reveal everything on them shortly after the
+         swap so no control can sit at opacity 0 waiting for a scroll the
+         visitor may never make. Home keeps its scroll reveal. */
+      if (name !== "home") {
+        for (var m = 0; m < els.length; m++) els[m].classList.add("in");
+      }
+    }, 60);
+  }
+  var scrollBtn = document.querySelector("[data-scrollto]");
+  if (scrollBtn) scrollBtn.addEventListener("click", function(e){
+    e.preventDefault();
+    var target = document.getElementById(scrollBtn.getAttribute("data-scrollto"));
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  /* Portal transition: internal page links pass through the ring —
+     the veil closes, the ring blooms, the page swaps underneath,
+     then the veil lifts. Back/forward and first load stay instant. */
+  var REDUCED_PT = false;
+  try { REDUCED_PT = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
+  var pt = document.getElementById("portal-transition");
+  var ptBusy = false;
+  function goTo(hash){
+    var name = routes[hash] || "home";
+    if (name === current()) { window.scrollTo(0, 0); return; }
+    if (REDUCED_PT || !pt || ptBusy) { window.location.hash = hash; return; }
+    ptBusy = true;
+    pt.classList.add("in");
+    setTimeout(function(){
+      window.location.hash = hash;
+      pt.classList.add("out");
+      setTimeout(function(){
+        pt.classList.remove("in");
+        pt.classList.remove("out");
+        ptBusy = false;
+      }, 500);
+    }, 470);
+  }
+  document.addEventListener("click", function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="#/"]') : null;
+    if (!a || a.hasAttribute("data-scrollto")) return;
+    var hash = a.getAttribute("href");
+    if (!(hash in routes)) return;
+    e.preventDefault();
+    goTo(hash);
+  });
+  window.addEventListener("hashchange", function(){ show(current(), true); });
+  show(current(), false);
+})();
+</script>
+<script src="assets/img-data-1.js"></script><script src="assets/img-data-2.js"></script><script>document.querySelectorAll("img[data-img]").forEach(function(im){var v=window[im.getAttribute("data-img")];if(v){im.src=v;}});</script></body>
+</html>
